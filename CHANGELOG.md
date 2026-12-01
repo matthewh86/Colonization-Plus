@@ -768,3 +768,17 @@ Changes since rel95 (work released in rel96, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel97 (2026-11-29)
+
+Changes since rel96 (work released in rel97, 3 items):
+
+#### Interface & information
+- Europe screen: hovering goods no longer briefly changes the price spacing (CPM275)
+- Army Report: forgotten units are marked, with their orders in red and the turns waited (CPM270)
+
+#### Nations & big features
+- LAN turns: simultaneous orders and an end of turn that waits for all (CPM211)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
