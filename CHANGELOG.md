@@ -728,3 +728,19 @@ Changes since rel90 (work released in rel91 and rel92, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel94 (2026-11-27)
+
+Changes since rel92 (work released in rel93 and rel94, 3 items):
+
+#### Interface & information
+- Profession menu in three tabs: Commons and Fields, Trades, Units (CPM177)
+
+#### Colonies & production
+- Revolt risk indicator for colonies with disloyal colonists, on the colony screen and the map info panel (CPM69)
+
+#### Stability & saves
+- The Resin Tapper no longer disappears (CPM258)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
