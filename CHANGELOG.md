@@ -744,3 +744,16 @@ Changes since rel92 (work released in rel93 and rel94, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel95 (2026-11-28)
+
+Changes since rel94 (work released in rel95, 2 items):
+
+#### Founding Fathers
+- Jan de Witt: the unlock bonus moves to the Continental Congress office and de Witt gets a new bonus (CPM238)
+
+#### Interface & information
+- The F6 Colony Adviser report shows the current screens again (CPM274)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
