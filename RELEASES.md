@@ -8,7 +8,113 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-79 releases from rel1 to rel88, 19 of them published.
+91 releases from rel1 to rel100, 27 of them published.
+
+## rel100 (2026-11-29)
+
+Not published (internal test build).
+
+1 item:
+
+- F60 dispatcher entries e_pedia, e_pgoods and uthln call RTLink stubs with the game's BP (CPM204)
+
+## rel99 (2026-11-29)
+
+Not published (internal test build).
+
+1 item:
+
+- Chain field job from a building: the colonist gets a square via the job menu (CPM273)
+
+## rel98 (2026-11-29)
+
+Published: [rel98 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel98).
+
+2 items:
+
+- Sound effects play again: combat, fortification, the building-complete cheer and the cavalry attack (CPM278)
+- Chain field jobs: a colonist moved from a building to Indigo Planter, Cacao Planter or Resin Tapper through the tile menu is placed on a square (CPM283)
+
+## rel97 (2026-11-29)
+
+Published: [rel97 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel97).
+
+3 items:
+
+- Europe screen: hovering goods no longer briefly changes the price spacing (CPM275)
+- LAN turns: simultaneous orders and an end of turn that waits for all (CPM211)
+- Army Report: forgotten units are marked, with their orders in red and the turns waited (CPM270)
+
+## rel96 (2026-11-28)
+
+Published: [rel96 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel96).
+
+2 items:
+
+- Gate map: the CPM152 generator maps to a suite (CPM239)
+- f4emu test: a call into an overlay without a handler (CPM272)
+
+## rel95 (2026-11-28)
+
+Published: [rel95 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel95).
+
+2 items:
+
+- Jan de Witt: the unlock bonus moves to the Continental Congress office and de Witt gets a new bonus (CPM238)
+- The F6 Colony Adviser report shows the current screens again (CPM274)
+
+## rel94 (2026-11-27)
+
+Published: [rel94 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel94).
+
+2 items:
+
+- Revolt risk indicator for colonies with disloyal colonists, on the colony screen and the map info panel (CPM69)
+- The Resin Tapper no longer disappears (CPM258)
+
+## rel93 (2026-11-27)
+
+Not published (internal test build).
+
+1 item:
+
+- Profession menu in three tabs: Commons and Fields, Trades, Units (CPM177)
+
+## rel92 (2026-11-27)
+
+Published: [rel92 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel92).
+
+3 items:
+
+- Every 'Indian' is changed to 'Native' (CPM190)
+- Unit maintenance starts only after the first colony is founded (CPM162)
+- Large Americas: the powers' starting places are spread out (CPM186)
+
+## rel91 (2026-11-26)
+
+Not published (internal test build).
+
+1 item:
+
+- Villages show their skill once a colonist was sent to learn it (CPM165)
+
+## rel90 (2026-11-25)
+
+Published: [rel90 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel90).
+
+2 items:
+
+- Combat sound effects sound closer to the base game (CPM160)
+- The game asks before a village trains a Scout as a Seasoned Scout (CPM185)
+
+## rel89 (2026-11-25)
+
+Published: [rel89 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel89).
+
+2 items:
+
+- Villages no longer offer a map that would mostly show explored land (CPM161)
+- Colony names that run into each other are truncated on the map (CPM163)
 
 ## rel88 (2026-11-24)
 
