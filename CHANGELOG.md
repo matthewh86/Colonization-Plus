@@ -782,3 +782,16 @@ Changes since rel96 (work released in rel97, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel98 (2026-11-29)
+
+Changes since rel97 (work released in rel98, 2 items):
+
+#### Combat
+- Sound effects play again: combat, fortification, the building-complete cheer and the cavalry attack (CPM278)
+
+#### Colonies & production
+- Chain field jobs: a colonist moved from a building to Indigo Planter, Cacao Planter or Resin Tapper through the tile menu is placed on a square (CPM283)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
