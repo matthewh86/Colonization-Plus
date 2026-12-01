@@ -709,3 +709,22 @@ Changes since rel89 (work released in rel90, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel92 (2026-11-27)
+
+Changes since rel90 (work released in rel91 and rel92, 4 items):
+
+#### Natives & missions
+- Villages show their skill once a colonist was sent to learn it (CPM165)
+
+#### Interface & information
+- Every 'Indian' is changed to 'Native' (CPM190)
+
+#### Colonies & production
+- Unit maintenance starts only after the first colony is founded (CPM162)
+
+#### Map generation
+- Large Americas: the powers' starting places are spread out (CPM186)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
