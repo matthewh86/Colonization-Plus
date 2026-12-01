@@ -696,3 +696,16 @@ Changes since rel88 (work released in rel89, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel90 (2026-11-25)
+
+Changes since rel89 (work released in rel90, 2 items):
+
+#### Combat
+- Combat sound effects sound closer to the base game (CPM160)
+
+#### Natives & missions
+- The game asks before a village trains a Scout as a Seasoned Scout (CPM185)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
