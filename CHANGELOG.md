@@ -683,3 +683,16 @@ Changes since rel87 (work released in rel88, 2 items):
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
 
 From rel88 the patcher also installs ColDump, the crash report tool. With the two boxes ticked (the default) it adds a "Colonization mod" shortcut that starts the crash watch and the game, and a small Windows start-up helper that starts the watch when the game is launched from GOG Galaxy or Steam. Untick them to skip either; Restore removes them again.
+
+## rel89 (2026-11-25)
+
+Changes since rel88 (work released in rel89, 2 items):
+
+#### Natives & missions
+- Villages no longer offer a map that would mostly show explored land (CPM161)
+
+#### Interface & information
+- Colony names that run into each other are truncated on the map (CPM163)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
