@@ -757,3 +757,14 @@ Changes since rel94 (work released in rel95, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel96 (2026-11-28)
+
+Changes since rel95 (work released in rel96, 2 items):
+
+#### Testing
+- Gate map: the CPM152 generator maps to a suite (CPM239)
+- f4emu test: a call into an overlay without a handler (CPM272)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
