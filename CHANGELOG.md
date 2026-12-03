@@ -795,3 +795,62 @@ Changes since rel97 (work released in rel98, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel101 (2026-12-02)
+
+Changes since rel98 (work released in rel99, rel100 and rel101, 7 items):
+
+#### Natives & missions
+- Native villages mostly teach the expert for the bonus resource beside them (CPM105)
+
+#### Colonies & production
+- Chain field job from a building: the colonist gets a square via the job menu (CPM273)
+- Clicking a Cacao Planter then a Farmer in the field no longer makes a temporary copy of the colonist in another field (CPM287)
+
+#### Interface & information
+- F60 dispatcher entries e_pedia, e_pgoods and uthln call RTLink stubs with the game's BP (CPM204)
+
+#### Testing
+- t44 'newb' test: Zoom to colony showed the docks quarter instead of the luxury quarter (CPM117)
+- cpm198 test: case 3 Hills read the wrong value once (CPM228)
+- Release previews: every release again gets a preview copy for play testing (CPM285)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel104 (2026-12-03)
+
+Changes since rel101 (work released in rel102, rel103 and rel104, 8 items):
+
+#### Colonies & production
+- Postal network: a first Service unit may go to a lone Post Office's own route group (CPM225)
+
+#### Europe, taxes & the Crown
+- Text fix: 'Russians' where the plural is needed, not 'Russian' (CPM281)
+
+#### AI & diplomacy
+- Foreign Affairs relations: an 8x8 grid with names and flags; click a value for its reasons (CPM295)
+
+#### Interface & information
+- Retire goes to the main menu after the score is shown (CPM170)
+- Foreign scouting reports only about powers and tribes already met (CPM188)
+
+#### Map generation
+- A map file 60 or fewer squares wide and over 72 rows tall no longer overruns the AI grids (CPM250)
+
+#### Testing
+- Art rule: no green on drawn units, which are hard to see on green terrain (CPM263)
+- The release gate reports master's own failing tests apart, so a release is not failed for them (CPM290)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel105 (2026-12-03)
+
+Changes since rel104 (work released in rel105, 1 item):
+
+#### Ships & movement
+- The go-to preview no longer reveals hidden units under the fog of war by routing around them (CPM300)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

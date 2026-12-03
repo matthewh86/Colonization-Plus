@@ -8,7 +8,56 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-91 releases from rel1 to rel100, 27 of them published.
+96 releases from rel1 to rel105, 30 of them published.
+
+## rel105 (2026-12-03)
+
+Published: [rel105 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel105).
+
+1 item:
+
+- The go-to preview no longer reveals hidden units under the fog of war by routing around them (CPM300)
+
+## rel104 (2026-12-03)
+
+Published: [rel104 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel104).
+
+3 items:
+
+- Foreign Affairs relations: an 8x8 grid with names and flags; click a value for its reasons (CPM295)
+- Foreign scouting reports only about powers and tribes already met (CPM188)
+- The release gate reports master's own failing tests apart, so a release is not failed for them (CPM290)
+
+## rel103 (2026-12-03)
+
+Not published (internal test build).
+
+3 items:
+
+- Postal network: a first Service unit may go to a lone Post Office's own route group (CPM225)
+- Text fix: 'Russians' where the plural is needed, not 'Russian' (CPM281)
+- A map file 60 or fewer squares wide and over 72 rows tall no longer overruns the AI grids (CPM250)
+
+## rel102 (2026-12-03)
+
+Not published (internal test build).
+
+2 items:
+
+- Retire goes to the main menu after the score is shown (CPM170)
+- Art rule: no green on drawn units, which are hard to see on green terrain (CPM263)
+
+## rel101 (2026-12-02)
+
+Published: [rel101 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel101).
+
+5 items:
+
+- Native villages mostly teach the expert for the bonus resource beside them (CPM105)
+- Clicking a Cacao Planter then a Farmer in the field no longer makes a temporary copy of the colonist in another field (CPM287)
+- t44 'newb' test: Zoom to colony showed the docks quarter instead of the luxury quarter (CPM117)
+- cpm198 test: case 3 Hills read the wrong value once (CPM228)
+- Release previews: every release again gets a preview copy for play testing (CPM285)
 
 ## rel100 (2026-11-29)
 
