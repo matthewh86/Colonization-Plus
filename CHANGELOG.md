@@ -854,3 +854,16 @@ Changes since rel104 (work released in rel105, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel107 (2026-12-03)
+
+Changes since rel105 (work released in rel106 and rel107, 2 items):
+
+#### Interface & information
+- Foreign relations popups grouped, on new lines, highlighted (CPM155)
+
+#### Testing
+- One script that brings a card branch up to the open integ/relNN unattended, for the hub's rebase job (HUB650, D144) (CPM289)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

@@ -8,7 +8,23 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-96 releases from rel1 to rel105, 30 of them published.
+98 releases from rel1 to rel107, 31 of them published.
+
+## rel107 (2026-12-03)
+
+Published: [rel107 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel107).
+
+1 item:
+
+- Foreign relations popups grouped, on new lines, highlighted (CPM155)
+
+## rel106 (2026-12-03)
+
+Not published (internal test build).
+
+1 item:
+
+- One script that brings a card branch up to the open integ/relNN unattended, for the hub's rebase job (HUB650, D144) (CPM289)
 
 ## rel105 (2026-12-03)
 
