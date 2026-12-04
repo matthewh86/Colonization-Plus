@@ -867,3 +867,17 @@ Changes since rel105 (work released in rel106 and rel107, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel109 (2026-12-04)
+
+Changes since rel107 (work released in rel108 and rel109, 3 items):
+
+#### Ships & movement
+- Fixed: Held go-to order over unexplored terrain removes the preview trail (CPM299)
+
+#### Other changes
+- Port HUB672's bundled colplus plugin change: the release preview step is a preview-copy job (preview_job, build + machine args) into the project's own plugin (CPM291)
+- Fixed: Caravel loops between two tiles and never reaches the port (Fort Nya Elfsborg to Nya Gothenborg) (CPM284)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

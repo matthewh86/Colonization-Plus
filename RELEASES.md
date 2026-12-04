@@ -8,7 +8,24 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-98 releases from rel1 to rel107, 31 of them published.
+100 releases from rel1 to rel109, 32 of them published.
+
+## rel109 (2026-12-04)
+
+Published: [rel109 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel109).
+
+2 items:
+
+- Fixed: Caravel loops between two tiles and never reaches the port (Fort Nya Elfsborg to Nya Gothenborg) (CPM284)
+- Fixed: Held go-to order over unexplored terrain removes the preview trail (CPM299)
+
+## rel108 (2026-12-03)
+
+Not published (internal test build).
+
+1 item:
+
+- Port HUB672's bundled colplus plugin change: the release preview step is a preview-copy job (preview_job, build + machine args) into the project's own plugin (CPM291)
 
 ## rel107 (2026-12-03)
 
