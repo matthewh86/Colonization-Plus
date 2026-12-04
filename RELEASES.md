@@ -8,7 +8,25 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-104 releases from rel1 to rel113, 34 of them published.
+106 releases from rel1 to rel115, 35 of them published.
+
+## rel115 (2026-12-04)
+
+Published: [rel115 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel115).
+
+1 item:
+
+- The first colony gets a free Town Hall (CPM313)
+
+## rel114 (2026-12-04)
+
+Not published (internal test build).
+
+3 items:
+
+- Computer powers explore ruins near their settlements (CPM317)
+- Fixed: Hover route of a Go To unit is planned over the hidden map (CPM346)
+- Fixed: Foreign Affairs report shows wrong values (65535K gold, 254% tax, 1% rebellion) (CPM294)
 
 ## rel113 (2026-12-04)
 

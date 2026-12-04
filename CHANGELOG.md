@@ -919,3 +919,22 @@ Changes since rel110 (work released in rel111, rel112 and rel113, 8 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel115 (2026-12-04)
+
+Changes since rel113 (work released in rel114 and rel115, 4 items):
+
+#### Colonies & production
+- The first colony gets a free Town Hall (CPM313)
+
+#### AI & diplomacy
+- Computer powers explore ruins near their settlements (CPM317)
+
+#### Interface & information
+- Fixed: Foreign Affairs report shows wrong values (65535K gold, 254% tax, 1% rebellion) (CPM294)
+
+#### Other changes
+- Fixed: Hover route of a Go To unit is planned over the hidden map (CPM346)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
