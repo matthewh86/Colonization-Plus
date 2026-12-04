@@ -881,3 +881,16 @@ Changes since rel107 (work released in rel108 and rel109, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel110 (2026-12-04)
+
+Changes since rel109 (work released in rel110, 2 items):
+
+#### Natives & missions
+- Colonizopedia: a Native Tribes page with each tribe's leader and history (CPM103)
+
+#### Other changes
+- Fixed: F61 build box e_nsline calls RTLink stubs with the game's BP (CPM202 pattern) (CPM271)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
