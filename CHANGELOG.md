@@ -894,3 +894,28 @@ Changes since rel109 (work released in rel110, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel113 (2026-12-04)
+
+Changes since rel110 (work released in rel111, rel112 and rel113, 8 items):
+
+#### Combat
+- Captured Veterans keep veterancy, with 10 extra turns of disloyalty (CPM303)
+
+#### Ships & movement
+- Fixed: Go-to preview: no cross for a loaded ship ordered to a port or the shore (CPM301)
+- Fixed: Go-to preview: no cross for a loaded ship ordered to a port or the shore (CPM301)
+
+#### Natives & missions
+- Native Allies get the same colony production bonuses and maluses as converts (CPM305)
+
+#### Interface & information
+- Army Upkeep as a proper report (CPM189)
+- Colony button bugs (CPM234)
+- A Quit button at the bottom right of the main menu (CPM171)
+
+#### Map generation
+- Fixed: Too many native villages spawn, especially on Large America (CPM306)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

@@ -8,7 +8,36 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-101 releases from rel1 to rel110, 33 of them published.
+104 releases from rel1 to rel113, 34 of them published.
+
+## rel113 (2026-12-04)
+
+Published: [rel113 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel113).
+
+1 item:
+
+- A Quit button at the bottom right of the main menu (CPM171)
+
+## rel112 (2026-12-04)
+
+Not published (internal test build).
+
+3 items:
+
+- Fixed: Go-to preview: no cross for a loaded ship ordered to a port or the shore (CPM301)
+- Colony button bugs (CPM234)
+- Fixed: Too many native villages spawn, especially on Large America (CPM306)
+
+## rel111 (2026-12-04)
+
+Not published (internal test build).
+
+4 items:
+
+- Native Allies get the same colony production bonuses and maluses as converts (CPM305)
+- Army Upkeep as a proper report (CPM189)
+- Fixed: Go-to preview: no cross for a loaded ship ordered to a port or the shore (CPM301)
+- Captured Veterans keep veterancy, with 10 extra turns of disloyalty (CPM303)
 
 ## rel110 (2026-12-04)
 
