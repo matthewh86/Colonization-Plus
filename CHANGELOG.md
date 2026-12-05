@@ -938,3 +938,13 @@ Changes since rel113 (work released in rel114 and rel115, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel116 (2026-12-05)
+
+Changes since rel115 (work released in rel116, 1 item):
+
+#### Interface & information
+- Fixed: Colony screen: Stable/Warehouse sits too low, sprite and selection box leave stray pixels (CPM293)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

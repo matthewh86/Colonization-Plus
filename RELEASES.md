@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-106 releases from rel1 to rel115, 35 of them published.
+107 releases from rel1 to rel116, 36 of them published.
+
+## rel116 (2026-12-05)
+
+Published: [rel116 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel116).
+
+1 item:
+
+- Fixed: Colony screen: Stable/Warehouse sits too low, sprite and selection box leave stray pixels (CPM293)
 
 ## rel115 (2026-12-04)
 
