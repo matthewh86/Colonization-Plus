@@ -983,3 +983,16 @@ Changes since rel117 (work released in rel118, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel119 (2026-12-05)
+
+Changes since rel118 (work released in rel119, 2 items):
+
+#### Interface & information
+- Fixed: Religious Adviser: 'Religious unrest in' names the home nation, not the colonial nation (CPM392)
+
+#### Map generation
+- What new terrain the DOS game can hold: terrain codes, map format, tiles, saves and AI (CPM431)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

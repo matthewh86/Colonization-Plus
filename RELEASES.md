@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-109 releases from rel1 to rel118, 38 of them published.
+110 releases from rel1 to rel119, 39 of them published.
+
+## rel119 (2026-12-05)
+
+Published: [rel119 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel119).
+
+2 items:
+
+- What new terrain the DOS game can hold: terrain codes, map format, tiles, saves and AI (CPM431)
+- Fixed: Religious Adviser: 'Religious unrest in' names the home nation, not the colonial nation (CPM392)
 
 ## rel118 (2026-12-05)
 
