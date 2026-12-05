@@ -8,7 +8,18 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-108 releases from rel1 to rel117, 37 of them published.
+109 releases from rel1 to rel118, 38 of them published.
+
+## rel118 (2026-12-05)
+
+Published: [rel118 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel118).
+
+4 items:
+
+- Fixed: q25emu is red on master rel114: @MISC14 is 541 characters (limit 526) (CPM381)
+- Fixed: Religious adviser: the crosses are not visible (CPM298)
+- Free upper memory for new resident hooks (none left on integ/rel113) (CPM353)
+- Found colonies on Mountains: 80 Tools, a warning popup, several turns (CPM314)
 
 ## rel117 (2026-12-05)
 

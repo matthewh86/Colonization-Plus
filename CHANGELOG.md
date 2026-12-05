@@ -964,3 +964,22 @@ Changes since rel116 (work released in rel117, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel118 (2026-12-05)
+
+Changes since rel117 (work released in rel118, 4 items):
+
+#### Stability & saves
+- Fixed: q25emu is red on master rel114: @MISC14 is 541 characters (limit 526) (CPM381)
+
+#### Colonies & production
+- Found colonies on Mountains: 80 Tools, a warning popup, several turns (CPM314)
+
+#### Interface & information
+- Fixed: Religious adviser: the crosses are not visible (CPM298)
+
+#### Testing
+- Free upper memory for new resident hooks (none left on integ/rel113) (CPM353)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
