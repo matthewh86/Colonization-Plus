@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-110 releases from rel1 to rel119, 39 of them published.
+111 releases from rel1 to rel120, 40 of them published.
+
+## rel120 (2026-12-05)
+
+Published: [rel120 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel120).
+
+1 item:
+
+- Fixed: hard crash during the computer powers' turn (overlay manager error) (CPM451)
 
 ## rel119 (2026-12-05)
 

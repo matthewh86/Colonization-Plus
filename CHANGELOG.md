@@ -996,3 +996,13 @@ Changes since rel118 (work released in rel119, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel120 (2026-12-05)
+
+Changes since rel119 (work released in rel120, 1 item):
+
+#### Stability & saves
+- Fixed: hard crash during the computer powers' turn (overlay manager error) (CPM451)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
