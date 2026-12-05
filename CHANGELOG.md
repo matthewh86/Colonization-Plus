@@ -948,3 +948,19 @@ Changes since rel115 (work released in rel116, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel117 (2026-12-05)
+
+Changes since rel116 (work released in rel117, 3 items):
+
+#### Combat
+- Spanish, Russian and Swedish unique land units are an upgrade above Veterans (CPM302)
+
+#### Colonies & production
+- Huntsman cabin terrain improvement (CPM179)
+
+#### Interface & information
+- Selecting another nation's tile shows a breakdown of the units there (CPM311)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

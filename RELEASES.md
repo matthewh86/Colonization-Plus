@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-107 releases from rel1 to rel116, 36 of them published.
+108 releases from rel1 to rel117, 37 of them published.
+
+## rel117 (2026-12-05)
+
+Published: [rel117 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel117).
+
+3 items:
+
+- Spanish, Russian and Swedish unique land units are an upgrade above Veterans (CPM302)
+- Huntsman cabin terrain improvement (CPM179)
+- Selecting another nation's tile shows a breakdown of the units there (CPM311)
 
 ## rel116 (2026-12-05)
 
