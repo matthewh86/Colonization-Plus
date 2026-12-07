@@ -1066,3 +1066,13 @@ Changes since rel123 (work released in rel124, 5 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel125 (2026-12-07)
+
+Changes since rel124 (work released in rel125, 1 item):
+
+#### Colonies & production
+- Colony screen: room for new building lots (CPM59, CPM61, CPM70) (CPM72)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
