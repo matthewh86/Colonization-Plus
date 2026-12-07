@@ -1086,3 +1086,22 @@ Changes since rel125 (work released in rel126, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel127 (2026-12-07)
+
+Changes since rel126 (work released in rel127, 4 items):
+
+#### Natives & missions
+- Fixed: Village skills: find why Dragoon is offered and keep every draw and name teachable (CPM388)
+
+#### Colonies & production
+- Master Carpenter and Blacksmith work Trade Goods as experts (CPM316)
+
+#### Founding Fathers
+- Fixed: Founding Fathers report: no nation named for unmet powers, and only with a Secretary of Foreign Affairs (CPM396)
+
+#### Audio
+- Fixed: Jukebox: name the three 'Unused Anthem' tracks after what they are (CPM409)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

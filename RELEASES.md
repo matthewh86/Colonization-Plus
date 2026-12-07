@@ -8,7 +8,18 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-116 releases from rel1 to rel126, 44 of them published.
+117 releases from rel1 to rel127, 45 of them published.
+
+## rel127 (2026-12-07)
+
+Published: [rel127 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel127).
+
+4 items:
+
+- Master Carpenter and Blacksmith work Trade Goods as experts (CPM316)
+- Fixed: Village skills: find why Dragoon is offered and keep every draw and name teachable (CPM388)
+- Fixed: Jukebox: name the three 'Unused Anthem' tracks after what they are (CPM409)
+- Fixed: Founding Fathers report: no nation named for unmet powers, and only with a Secretary of Foreign Affairs (CPM396)
 
 ## rel126 (2026-12-07)
 
