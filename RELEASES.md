@@ -8,7 +8,19 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-113 releases from rel1 to rel123, 41 of them published.
+114 releases from rel1 to rel124, 42 of them published.
+
+## rel124 (2026-12-07)
+
+Published: [rel124 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel124).
+
+5 items:
+
+- Fixed: Soak test f10d waits hours on a crashed game: a hung DOSBox holds the game lane (CPM454)
+- Fixed: cpm84 and cpm139 fail on game master in a desktop suite job (Staging autosaves never come; replay_exact finds no PATCHES.json) (CPM464)
+- Completed Work builds as a standalone public page, with the public checks (CPM457)
+- Fixed: Round check runs inside a transient module: CPM126's colony-founding hooks are refused, and its return founds nothing once they run (CPM465)
+- Fixed: Foreign Affairs: no attitude values for unmet powers, and only once a Secretary of Foreign Affairs is elected (CPM393)
 
 ## rel123 (2026-12-06)
 

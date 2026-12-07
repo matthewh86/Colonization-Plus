@@ -1046,3 +1046,23 @@ Changes since rel120 (work released in rel121 and rel123, 15 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel124 (2026-12-07)
+
+Changes since rel123 (work released in rel124, 5 items):
+
+#### Stability & saves
+- Fixed: Round check runs inside a transient module: CPM126's colony-founding hooks are refused, and its return founds nothing once they run (CPM465)
+
+#### AI & diplomacy
+- Fixed: Foreign Affairs: no attitude values for unmet powers, and only once a Secretary of Foreign Affairs is elected (CPM393)
+
+#### Other changes
+- Fixed: cpm84 and cpm139 fail on game master in a desktop suite job (Staging autosaves never come; replay_exact finds no PATCHES.json) (CPM464)
+
+#### Testing
+- Fixed: Soak test f10d waits hours on a crashed game: a hung DOSBox holds the game lane (CPM454)
+- Completed Work builds as a standalone public page, with the public checks (CPM457)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
