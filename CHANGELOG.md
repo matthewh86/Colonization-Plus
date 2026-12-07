@@ -1105,3 +1105,13 @@ Changes since rel126 (work released in rel127, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel128 (2026-12-07)
+
+Changes since rel127 (work released in rel128, 1 item):
+
+#### Audio
+- Fixed: Jukebox: Washington Artillery March (2) is a duplicate of the first (CPM410)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

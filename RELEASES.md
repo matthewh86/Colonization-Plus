@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-117 releases from rel1 to rel127, 45 of them published.
+118 releases from rel1 to rel128, 46 of them published.
+
+## rel128 (2026-12-07)
+
+Published: [rel128 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel128).
+
+1 item:
+
+- Fixed: Jukebox: Washington Artillery March (2) is a duplicate of the first (CPM410)
 
 ## rel127 (2026-12-07)
 
