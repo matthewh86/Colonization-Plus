@@ -8,7 +8,36 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-111 releases from rel1 to rel120, 40 of them published.
+113 releases from rel1 to rel123, 41 of them published.
+
+## rel123 (2026-12-06)
+
+Published: [rel123 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel123).
+
+2 items:
+
+- Colony screen: hovering a good shows its price in Europe (CPM276)
+- Other Attach/Convoy refusals with the explorer adviser? (CPM252)
+
+## rel121 (2026-12-06)
+
+Not published (internal test build).
+
+13 items:
+
+- Fixed: f76 silence_gp test is flaky: polls between the song's end and the gap counter being set (CPM219)
+- f75 test flake: a second migrated site (44,14) appeared once (CPM49 branch gate) (CPM230)
+- cpm102 test flake: Game Concepts 'Mail' row 11 text not in RAM once (rel85 release gate) (CPM237)
+- cpm129 test flake: one message box without an adviser face (cpm129_box_49, 38 boxes, 36 military) in a gate (CPM247)
+- Flaky f10: Small map generated too few villages once (418 land, 28 villages) in the rel87 gate (CPM249)
+- LAN survey: are the turn loop, random numbers and AI the same on two machines (CPM209)
+- Fixed: Scrollwheel doesn't work (DOSBox Staging) (CPM233)
+- Fixed: War check (B6's edit at 0x2F4EE) leaves a stray 'push bx': SI and DI are wrong after it (CPM221)
+- Fixed: Text drawer drops '%': Colonizopedia and postal texts show '+50 hammers' instead of '+50%' (CPM63)
+- Huntsman profession; Farmers lose the bonus on game (CPM180)
+- Old king figure as the courtier beside Audience messages in the Europe dock (CPM107)
+- Deeper diplomacy between European powers (CPM21)
+- Fixed: Terrain 04h mark stays on a square after a later Clear Forest (CPM118)
 
 ## rel120 (2026-12-05)
 
