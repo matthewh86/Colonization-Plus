@@ -1076,3 +1076,13 @@ Changes since rel124 (work released in rel125, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel126 (2026-12-07)
+
+Changes since rel125 (work released in rel126, 1 item):
+
+#### Audio
+- Fixed: Jukebox: event music does not interrupt a song that already interrupted another (CPM403)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

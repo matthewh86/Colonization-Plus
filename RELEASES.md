@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-115 releases from rel1 to rel125, 43 of them published.
+116 releases from rel1 to rel126, 44 of them published.
+
+## rel126 (2026-12-07)
+
+Published: [rel126 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel126).
+
+1 item:
+
+- Fixed: Jukebox: event music does not interrupt a song that already interrupted another (CPM403)
 
 ## rel125 (2026-12-07)
 
