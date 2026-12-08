@@ -1131,3 +1131,16 @@ Changes since rel128 (work released in rel129, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel130 (2026-12-08)
+
+Changes since rel129 (work released in rel130, 2 items):
+
+#### Interface & information
+- Wars between powers: notification in the new grouped format (CPM390)
+
+#### Other changes
+- Fixed: Jukebox: after an event tune the resumed album song keeps the event's album, so the album goes on with event tunes (CPM442)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

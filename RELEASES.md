@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-119 releases from rel1 to rel129, 47 of them published.
+120 releases from rel1 to rel130, 48 of them published.
+
+## rel130 (2026-12-08)
+
+Published: [rel130 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel130).
+
+2 items:
+
+- Wars between powers: notification in the new grouped format (CPM390)
+- Fixed: Jukebox: after an event tune the resumed album song keeps the event's album, so the album goes on with event tunes (CPM442)
 
 ## rel129 (2026-12-08)
 
