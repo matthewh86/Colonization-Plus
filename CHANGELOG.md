@@ -1115,3 +1115,19 @@ Changes since rel127 (work released in rel128, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel129 (2026-12-08)
+
+Changes since rel128 (work released in rel129, 3 items):
+
+#### Natives & missions
+- Fixed: Village skills: correct existing saves and prove offer, panel and taught skill agree (CPM430)
+
+#### Interface & information
+- Default DOSBox configurations (0.74, Staging, X): fullscreen with a smooth pixel scaler (CPM452)
+
+#### Testing
+- universal-modder PR: all the reverse engineering learnings from Colonization (CPM458)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

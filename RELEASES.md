@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-118 releases from rel1 to rel128, 46 of them published.
+119 releases from rel1 to rel129, 47 of them published.
+
+## rel129 (2026-12-08)
+
+Published: [rel129 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel129).
+
+3 items:
+
+- Fixed: Village skills: correct existing saves and prove offer, panel and taught skill agree (CPM430)
+- Default DOSBox configurations (0.74, Staging, X): fullscreen with a smooth pixel scaler (CPM452)
+- universal-modder PR: all the reverse engineering learnings from Colonization (CPM458)
 
 ## rel128 (2026-12-07)
 
