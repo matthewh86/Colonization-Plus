@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-120 releases from rel1 to rel130, 48 of them published.
+121 releases from rel1 to rel131, 49 of them published.
+
+## rel131 (2026-12-08)
+
+Published: [rel131 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel131).
+
+3 items:
+
+- check_space fails: modules f26 and f43 differ from their space ledger records (CPM383)
+- Disloyal colonists outside a colony may defect back to their former nation (CPM71)
+- Goods list: room for more extra goods (Fish split from Food for CPM70) (CPM79)
 
 ## rel130 (2026-12-08)
 

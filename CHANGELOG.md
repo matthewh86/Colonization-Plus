@@ -1144,3 +1144,17 @@ Changes since rel129 (work released in rel130, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel131 (2026-12-08)
+
+Changes since rel130 (work released in rel131, 3 items):
+
+#### Colonies & production
+- Disloyal colonists outside a colony may defect back to their former nation (CPM71)
+- Goods list: room for more extra goods (Fish split from Food for CPM70) (CPM79)
+
+#### Testing
+- check_space fails: modules f26 and f43 differ from their space ledger records (CPM383)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
