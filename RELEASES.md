@@ -8,7 +8,24 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-123 releases from rel1 to rel133, 51 of them published.
+125 releases from rel1 to rel135, 52 of them published.
+
+## rel135 (2026-12-10)
+
+Published: [rel135 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel135).
+
+1 item:
+
+- Game menu: Colonization Score above Retire, without its F10 shortcut (CPM394)
+
+## rel134 (2026-12-10)
+
+Not published (internal test build).
+
+2 items:
+
+- Public roadmap page of the major and minor changes planned for Colonization+ (CPM476)
+- Fixed: Fix the cause of the DEA3:0000 invalid opcode crash, with a regression test (CPM501)
 
 ## rel133 (2026-12-09)
 

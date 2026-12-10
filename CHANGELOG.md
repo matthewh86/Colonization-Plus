@@ -1183,3 +1183,19 @@ Changes since rel132 (work released in rel133, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel135 (2026-12-10)
+
+Changes since rel133 (work released in rel134 and rel135, 3 items):
+
+#### Stability & saves
+- Fixed: Fix the cause of the DEA3:0000 invalid opcode crash, with a regression test (CPM501)
+
+#### Interface & information
+- Game menu: Colonization Score above Retire, without its F10 shortcut (CPM394)
+
+#### Other changes
+- Public roadmap page of the major and minor changes planned for Colonization+ (CPM476)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
