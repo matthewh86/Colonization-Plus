@@ -1169,3 +1169,17 @@ Changes since rel131 (work released in rel132, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel133 (2026-12-09)
+
+Changes since rel132 (work released in rel133, 3 items):
+
+#### Stability & saves
+- Fixed: ColDump writes an empty mod_version: fix it and record the game program hash (CPM500)
+- Fixed: Crash at DEA3:0000: find the crashed build and the cause, replay the session (CPM499)
+
+#### Ships & movement
+- Fixed: Path preview sometimes differs from the path the unit takes (CPM491)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

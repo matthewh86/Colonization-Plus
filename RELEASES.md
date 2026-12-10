@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-122 releases from rel1 to rel132, 50 of them published.
+123 releases from rel1 to rel133, 51 of them published.
+
+## rel133 (2026-12-09)
+
+Published: [rel133 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel133).
+
+3 items:
+
+- Fixed: ColDump writes an empty mod_version: fix it and record the game program hash (CPM500)
+- Fixed: Crash at DEA3:0000: find the crashed build and the cause, replay the session (CPM499)
+- Fixed: Path preview sometimes differs from the path the unit takes (CPM491)
 
 ## rel132 (2026-12-09)
 
