@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-121 releases from rel1 to rel131, 49 of them published.
+122 releases from rel1 to rel132, 50 of them published.
+
+## rel132 (2026-12-09)
+
+Published: [rel132 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel132).
+
+2 items:
+
+- Public roadmap page of the major and minor changes planned for Colonization+ (CPM476)
+- Fixed: Edit terrain cheat does nothing: it loops back into the Edit terrain menu (CPM481)
 
 ## rel131 (2026-12-08)
 

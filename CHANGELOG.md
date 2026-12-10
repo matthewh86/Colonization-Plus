@@ -1158,3 +1158,14 @@ Changes since rel130 (work released in rel131, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel132 (2026-12-09)
+
+Changes since rel131 (work released in rel132, 2 items):
+
+#### Other changes
+- Public roadmap page of the major and minor changes planned for Colonization+ (CPM476)
+- Fixed: Edit terrain cheat does nothing: it loops back into the Edit terrain menu (CPM481)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
