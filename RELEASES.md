@@ -8,7 +8,23 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-125 releases from rel1 to rel135, 52 of them published.
+127 releases from rel1 to rel137, 53 of them published.
+
+## rel137 (2026-12-12)
+
+Published: [rel137 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel137).
+
+1 item:
+
+- Pathfinding is very slow: measure it and choose the fix (CPM492)
+
+## rel136 (2026-12-11)
+
+Not published (internal test build).
+
+1 item:
+
+- Fixed: New goods are missing from the production summary (CPM471)
 
 ## rel135 (2026-12-10)
 

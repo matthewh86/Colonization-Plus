@@ -1199,3 +1199,16 @@ Changes since rel133 (work released in rel134 and rel135, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel137 (2026-12-12)
+
+Changes since rel135 (work released in rel136 and rel137, 2 items):
+
+#### Ships & movement
+- Pathfinding is very slow: measure it and choose the fix (CPM492)
+
+#### Colonies & production
+- Fixed: New goods are missing from the production summary (CPM471)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
