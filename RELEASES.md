@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-127 releases from rel1 to rel137, 53 of them published.
+128 releases from rel1 to rel138, 54 of them published.
+
+## rel138 (2026-12-13)
+
+Published: [rel138 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/rel138).
+
+2 items:
+
+- Edit buildings cheat when a colony is highlighted (CPM483)
+- Fixed: Main menu: the Hall of Fame medal is off-centre from the rest of the logo (CPM427)
 
 ## rel137 (2026-12-12)
 

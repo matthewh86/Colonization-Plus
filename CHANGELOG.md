@@ -1212,3 +1212,16 @@ Changes since rel135 (work released in rel136 and rel137, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## rel138 (2026-12-13)
+
+Changes since rel137 (work released in rel138, 2 items):
+
+#### Interface & information
+- Fixed: Main menu: the Hall of Fame medal is off-centre from the rest of the logo (CPM427)
+
+#### Other changes
+- Edit buildings cheat when a colony is highlighted (CPM483)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
