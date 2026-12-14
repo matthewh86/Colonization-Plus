@@ -1225,3 +1225,16 @@ Changes since rel137 (work released in rel138, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.139 (2026-12-13)
+
+Changes since rel138 (work released in snapshot-0.139, 2 items):
+
+#### Stability & saves
+- Fixed: Crash at DEA3:0000: find the crashed build and the cause, replay the session (CPM499)
+
+#### Natives & missions
+- cpm388emu survey moves villages in a stale copy of the village array (54ECh), so it redraws one village only (CPM480)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

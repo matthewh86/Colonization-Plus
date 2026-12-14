@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-128 releases from rel1 to rel138, 54 of them published.
+129 releases from rel1 to snapshot-0.139, 55 of them published.
+
+## snapshot-0.139 (2026-12-13)
+
+Published: [snapshot-0.139 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.139).
+
+2 items:
+
+- cpm388emu survey moves villages in a stale copy of the village array (54ECh), so it redraws one village only (CPM480)
+- Fixed: Crash at DEA3:0000: find the crashed build and the cause, replay the session (CPM499)
 
 ## rel138 (2026-12-13)
 
