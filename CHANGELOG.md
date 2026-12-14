@@ -1287,3 +1287,13 @@ Changes since snapshot-0.141 (work released in snapshot-0.142, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.143 (2026-12-14)
+
+Changes since snapshot-0.142 (work released in snapshot-0.143, 1 item):
+
+#### Natives & missions
+- Emulated save / load (q9_emu_test, savload) reads N8's chunk 27 pieces from the wrong segment: Q9 slots 84-127 and VALARM (CPM484)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

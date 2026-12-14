@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-132 releases from rel1 to snapshot-0.142, 58 of them published.
+133 releases from rel1 to snapshot-0.143, 59 of them published.
+
+## snapshot-0.143 (2026-12-14)
+
+Published: [snapshot-0.143 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.143).
+
+1 item:
+
+- Emulated save / load (q9_emu_test, savload) reads N8's chunk 27 pieces from the wrong segment: Q9 slots 84-127 and VALARM (CPM484)
 
 ## snapshot-0.142 (2026-12-14)
 
