@@ -8,7 +8,22 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-129 releases from rel1 to snapshot-0.139, 55 of them published.
+130 releases from rel1 to snapshot-0.140, 56 of them published.
+
+## snapshot-0.140 (2026-12-14)
+
+Published: [snapshot-0.140 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.140).
+
+8 items:
+
+- Fixed: Jukebox: switching Event Music off stops all music (CPM401)
+- Fixed: t41emu fails on master: the dump reader no longer names the error hook address as the T41 block (CPM504)
+- Staging tests that click (cpm139_staging, cpm88, player_conf) may miss at a display scale other than 100 %: check and drive them by keyboard or map clicks right (CPM469)
+- Change coldump icon to the Customize game compass (CPM513)
+- Rename 'European Status' to 'Europe (Port)' (CPM417)
+- Fixed: Colony screen: the Foreman can only be pressed on the left 2 px of the figure (CPM378)
+- Returning computer power may land on a Mountains site: its colony stands only three turns later (CPM498)
+- Flaky f10: Small map generated too few villages once (418 land, 28 villages) in the rel87 gate (CPM249)
 
 ## snapshot-0.139 (2026-12-13)
 

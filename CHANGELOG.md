@@ -1238,3 +1238,32 @@ Changes since rel138 (work released in snapshot-0.139, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.140 (2026-12-14)
+
+Changes since snapshot-0.139 (work released in snapshot-0.140, 8 items):
+
+#### Stability & saves
+- Fixed: t41emu fails on master: the dump reader no longer names the error hook address as the T41 block (CPM504)
+- Change coldump icon to the Customize game compass (CPM513)
+
+#### Colonies & production
+- Fixed: Colony screen: the Foreman can only be pressed on the left 2 px of the figure (CPM378)
+
+#### AI & diplomacy
+- Returning computer power may land on a Mountains site: its colony stands only three turns later (CPM498)
+
+#### Interface & information
+- Rename 'European Status' to 'Europe (Port)' (CPM417)
+
+#### Audio
+- Fixed: Jukebox: switching Event Music off stops all music (CPM401)
+
+#### Other changes
+- Staging tests that click (cpm139_staging, cpm88, player_conf) may miss at a display scale other than 100 %: check and drive them by keyboard or map clicks right (CPM469)
+
+#### Testing
+- Flaky f10: Small map generated too few villages once (418 land, 28 villages) in the rel87 gate (CPM249)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
