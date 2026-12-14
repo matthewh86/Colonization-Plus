@@ -1297,3 +1297,16 @@ Changes since snapshot-0.142 (work released in snapshot-0.143, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.144 (2026-12-14)
+
+Changes since snapshot-0.143 (work released in snapshot-0.144, 2 items):
+
+#### Audio
+- Jukebox: a song never comes back within 4 songs (shuffle and normal play) (CPM402)
+
+#### Other changes
+- Production panel: shortfall marks for the mod's manufactured goods (input missing) (CPM505)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

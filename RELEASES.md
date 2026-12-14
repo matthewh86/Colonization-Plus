@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-133 releases from rel1 to snapshot-0.143, 59 of them published.
+134 releases from rel1 to snapshot-0.144, 60 of them published.
+
+## snapshot-0.144 (2026-12-14)
+
+Published: [snapshot-0.144 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.144).
+
+2 items:
+
+- Production panel: shortfall marks for the mod's manufactured goods (input missing) (CPM505)
+- Jukebox: a song never comes back within 4 songs (shuffle and normal play) (CPM402)
 
 ## snapshot-0.143 (2026-12-14)
 
