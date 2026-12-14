@@ -1267,3 +1267,13 @@ Changes since snapshot-0.139 (work released in snapshot-0.140, 8 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.141 (2026-12-14)
+
+Changes since snapshot-0.140 (work released in snapshot-0.141, 1 item):
+
+#### Other changes
+- Random maps: sea lanes reach closer to the west coast instead of a thin strip (CPM489)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
