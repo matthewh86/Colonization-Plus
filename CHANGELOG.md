@@ -1330,3 +1330,22 @@ Changes since snapshot-0.145 (work released in snapshot-0.146, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.147 (2026-12-15)
+
+Changes since snapshot-0.146 (work released in snapshot-0.147, 4 items):
+
+#### Stability & saves
+- t22emu fails on master: the big save-block checks 2-4 (BIGBLOK! test value not loaded, re-save changes the known chunks) (CPM534)
+
+#### Colonies & production
+- Fixed: War session: the stack keeps only 726 bytes unused above its limit (the memory rule wants 1,024) (CPM496)
+
+#### Other changes
+- Fixed: cpm430emu writes village records that the test harness overwrites before the game runs, so the reported square is never tested (CPM506)
+
+#### Testing
+- Default scaler advinterp3x in every DOSBox configuration (CPM509)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

@@ -8,7 +8,18 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-136 releases from rel1 to snapshot-0.146, 62 of them published.
+137 releases from rel1 to snapshot-0.147, 63 of them published.
+
+## snapshot-0.147 (2026-12-15)
+
+Published: [snapshot-0.147 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.147).
+
+4 items:
+
+- Fixed: War session: the stack keeps only 726 bytes unused above its limit (the memory rule wants 1,024) (CPM496)
+- Default scaler advinterp3x in every DOSBox configuration (CPM509)
+- Fixed: cpm430emu writes village records that the test harness overwrites before the game runs, so the reported square is never tested (CPM506)
+- t22emu fails on master: the big save-block checks 2-4 (BIGBLOK! test value not loaded, re-save changes the known chunks) (CPM534)
 
 ## snapshot-0.146 (2026-12-15)
 
