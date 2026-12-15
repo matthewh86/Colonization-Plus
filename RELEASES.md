@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-134 releases from rel1 to snapshot-0.144, 60 of them published.
+135 releases from rel1 to snapshot-0.145, 61 of them published.
+
+## snapshot-0.145 (2026-12-15)
+
+Published: [snapshot-0.145 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.145).
+
+1 item:
+
+- Last ship sunk: the King sends a Caravel and a loaned Frigate for a 10% tax rise (CPM510)
 
 ## snapshot-0.144 (2026-12-14)
 

@@ -1310,3 +1310,13 @@ Changes since snapshot-0.143 (work released in snapshot-0.144, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.145 (2026-12-15)
+
+Changes since snapshot-0.144 (work released in snapshot-0.145, 1 item):
+
+#### Europe, taxes & the Crown
+- Last ship sunk: the King sends a Caravel and a loaned Frigate for a 10% tax rise (CPM510)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
