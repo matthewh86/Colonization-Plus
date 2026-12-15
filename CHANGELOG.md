@@ -1320,3 +1320,13 @@ Changes since snapshot-0.144 (work released in snapshot-0.145, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.146 (2026-12-15)
+
+Changes since snapshot-0.145 (work released in snapshot-0.146, 1 item):
+
+#### Combat
+- Captured units keep their origin nation and are loyal at once if recaptured (CPM309)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
