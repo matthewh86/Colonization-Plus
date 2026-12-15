@@ -1349,3 +1349,13 @@ Changes since snapshot-0.146 (work released in snapshot-0.147, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.148 (2026-12-15)
+
+Changes since snapshot-0.147 (work released in snapshot-0.148, 1 item):
+
+#### Other changes
+- Replacement ships (CPM510 follow-up): sinking-only trigger, no disbanding of the loaned Frigate, harbour lock for a recalled Frigate (CPM529)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
