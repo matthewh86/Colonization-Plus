@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-139 releases from rel1 to snapshot-0.149, 65 of them published.
+140 releases from rel1 to snapshot-0.150, 66 of them published.
+
+## snapshot-0.150 (2026-12-17)
+
+Published: [snapshot-0.150 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.150).
+
+3 items:
+
+- Army Report part 2: armies by territory, per unit with orders, click to focus (CPM269)
+- Route previews: the path search is slow on long routes (about 1.6 s for a 61-square sea route) (CPM443)
+- Game side of the no-snapshot-on-a-broken-test rule: the release gate runs the known failing tests; promote refuses tests red on master (CPM545)
 
 ## snapshot-0.149 (2026-12-17)
 

@@ -1376,3 +1376,17 @@ Changes since snapshot-0.148 (work released in snapshot-0.149, 4 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.150 (2026-12-17)
+
+Changes since snapshot-0.149 (work released in snapshot-0.150, 3 items):
+
+#### Interface & information
+- Route previews: the path search is slow on long routes (about 1.6 s for a 61-square sea route) (CPM443)
+
+#### Other changes
+- Army Report part 2: armies by territory, per unit with orders, click to focus (CPM269)
+- Game side of the no-snapshot-on-a-broken-test rule: the release gate runs the known failing tests; promote refuses tests red on master (CPM545)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
