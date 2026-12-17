@@ -1359,3 +1359,20 @@ Changes since snapshot-0.147 (work released in snapshot-0.148, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.149 (2026-12-17)
+
+Changes since snapshot-0.148 (work released in snapshot-0.149, 4 items):
+
+#### Ships & movement
+- Pathfinder: restore close_move's target cache safely (B15 done right) (CPM522)
+
+#### Natives & missions
+- A small colonist picture beside the skill a village teaches (CPM157)
+- Fixed: Village trade wants aren't updated after trading (CPM511)
+
+#### Audio
+- Jukebox: the scroll wheel scrolls the album and song lists (CPM405)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
