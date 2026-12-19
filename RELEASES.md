@@ -8,11 +8,26 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-140 releases from rel1 to snapshot-0.150, 66 of them published.
+141 releases from rel1 to snapshot-0.151, 56 of them published.
+
+## snapshot-0.151 (2026-12-19)
+
+Published: [snapshot-0.151 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.151).
+
+8 items:
+
+- Tests: bgdrive click and drag send timed single events with exact aim (CPM487)
+- Jukebox: make 'Game picks' and 'Event Music' clear apart (names and help line) (CPM408)
+- G-tx: terrain-extension code in SEENX bits 4-7 (groundwork for CPM434, CPM436, CPM432) (CPM479)
+- Remove the Terrain Information report; right-click a terrain square in View Mode shows it (CPM395)
+- Memory suite: CPM11 popup save-under check failed once, passed on retry (gate of CPM296) (CPM535)
+- Fixed: Fix cpm93, new red in all three rel151 gates (jukebox cards CPM402 and CPM405 suspected) (CPM553)
+- Fixed: Every build, regen and in-game test fails on the desktop: the original game's install folder was renamed to per-language folders (EN, DE, ES, FR) and the game repo names the old folder in 137 places (CPM556)
+- Fixed: In-game drag suites f97, cpm299 and cpm301 fail on the desktop: the route module's data is gone when the test reads it during a held drag (also on the rel150 EXE) (CPM558)
 
 ## snapshot-0.150 (2026-12-17)
 
-Published: [snapshot-0.150 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.150).
+Withdrawn: removed from GitHub, a test failed on it.
 
 3 items:
 
@@ -22,7 +37,7 @@ Published: [snapshot-0.150 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.149 (2026-12-17)
 
-Published: [snapshot-0.149 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.149).
+Withdrawn: removed from GitHub, a test failed on it.
 
 4 items:
 
@@ -33,7 +48,7 @@ Published: [snapshot-0.149 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.148 (2026-12-15)
 
-Published: [snapshot-0.148 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.148).
+Withdrawn: removed from GitHub, a test failed on it.
 
 1 item:
 
@@ -41,7 +56,7 @@ Published: [snapshot-0.148 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.147 (2026-12-15)
 
-Published: [snapshot-0.147 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.147).
+Withdrawn: removed from GitHub, a test failed on it.
 
 4 items:
 
@@ -60,7 +75,7 @@ Published: [snapshot-0.146 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.145 (2026-12-15)
 
-Published: [snapshot-0.145 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.145).
+Withdrawn: removed from GitHub, a test failed on it.
 
 1 item:
 
@@ -68,7 +83,7 @@ Published: [snapshot-0.145 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.144 (2026-12-14)
 
-Published: [snapshot-0.144 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.144).
+Withdrawn: removed from GitHub, a test failed on it.
 
 2 items:
 
@@ -77,7 +92,7 @@ Published: [snapshot-0.144 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.143 (2026-12-14)
 
-Published: [snapshot-0.143 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.143).
+Withdrawn: removed from GitHub, a test failed on it.
 
 1 item:
 
@@ -85,7 +100,7 @@ Published: [snapshot-0.143 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.142 (2026-12-14)
 
-Published: [snapshot-0.142 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.142).
+Withdrawn: removed from GitHub, a test failed on it.
 
 1 item:
 
@@ -93,7 +108,7 @@ Published: [snapshot-0.142 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.141 (2026-12-14)
 
-Published: [snapshot-0.141 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.141).
+Withdrawn: removed from GitHub, a test failed on it.
 
 1 item:
 
@@ -101,7 +116,7 @@ Published: [snapshot-0.141 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.140 (2026-12-14)
 
-Published: [snapshot-0.140 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.140).
+Withdrawn: removed from GitHub, a test failed on it.
 
 8 items:
 
@@ -116,7 +131,7 @@ Published: [snapshot-0.140 on GitHub](https://github.com/matthewh86/Colonization
 
 ## snapshot-0.139 (2026-12-13)
 
-Published: [snapshot-0.139 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.139).
+Withdrawn: removed from GitHub, a test failed on it.
 
 2 items:
 
