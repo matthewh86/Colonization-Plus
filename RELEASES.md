@@ -8,7 +8,33 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-141 releases from rel1 to snapshot-0.151, 55 of them published.
+143 releases from rel1 to snapshot-0.153, 56 of them published.
+
+## snapshot-0.153 (2026-12-20)
+
+Published: [snapshot-0.153 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.153).
+
+3 items:
+
+- CPM492 bench: the flood repeat count keys on stack bytes only (wrong rep / prv numbers) (CPM527)
+- Trade screen themed like the game instead of a plain grey screen (CPM414)
+- Spike: what differs in the French, German and Spanish editions of Colonization from GOG and Steam (files, text resources, EXE, save format) and what the patcher must handle (CPM554)
+
+## snapshot-0.152 (2026-12-20)
+
+Not published (internal test build).
+
+9 items:
+
+- Path preview: stop the replay when the pointer moves (CPM523)
+- Package version line shows the public name snapshot-0.NN (tools/make_release.py) (CPM530)
+- Gate runs the tests that failed last time and the master_red tests first, and stops at the first one that still fails (CPM562)
+- Fixed: Player patcher and crash watch: find a GOG install split into per-language folders (EN, DE, ES, FR) (CPM557)
+- Fixed: Fix t41 (reader: build found by the SHA256, the save's year, no crash): red on master since the 16 December suite (CPM552)
+- Jukebox: the intro and closing tracks are still in the [Unused] album (CPM450)
+- Production report: a click goes to the next page instead of closing (CPM397)
+- Fixed: Fix cpm13emu and cpm408emu memory-size reds that fail the rel152 gate (CPM576)
+- Fixed: Red on master: cpm562emu fails 2 release gates in a row; rel152 fixes it before its next gate (rule 79) (CPM575)
 
 ## snapshot-0.151 (2026-12-19)
 

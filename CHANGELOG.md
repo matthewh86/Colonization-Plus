@@ -1433,3 +1433,58 @@ Changes since snapshot-0.146 (work released in snapshot-0.147, snapshot-0.148, s
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.153 (2026-12-20)
+
+Changes since snapshot-0.146 (work released in snapshot-0.147, snapshot-0.148, snapshot-0.149, snapshot-0.150, snapshot-0.151, snapshot-0.152 and snapshot-0.153, 32 items):
+
+#### Stability & saves
+- t22emu fails on master: the big save-block checks 2-4 (BIGBLOK! test value not loaded, re-save changes the known chunks) (CPM534)
+
+#### Ships & movement
+- Pathfinder: restore close_move's target cache safely (B15 done right) (CPM522)
+- G-tx: terrain-extension code in SEENX bits 4-7 (groundwork for CPM434, CPM436, CPM432) (CPM479)
+- Path preview: stop the replay when the pointer moves (CPM523)
+- CPM492 bench: the flood repeat count keys on stack bytes only (wrong rep / prv numbers) (CPM527)
+
+#### Natives & missions
+- A small colonist picture beside the skill a village teaches (CPM157)
+- Fixed: Village trade wants aren't updated after trading (CPM511)
+
+#### Colonies & production
+- Fixed: War session: the stack keeps only 726 bytes unused above its limit (the memory rule wants 1,024) (CPM496)
+
+#### Interface & information
+- Route previews: the path search is slow on long routes (about 1.6 s for a 61-square sea route) (CPM443)
+- Remove the Terrain Information report; right-click a terrain square in View Mode shows it (CPM395)
+- Production report: a click goes to the next page instead of closing (CPM397)
+- Trade screen themed like the game instead of a plain grey screen (CPM414)
+
+#### Audio
+- Jukebox: the scroll wheel scrolls the album and song lists (CPM405)
+- Jukebox: make 'Game picks' and 'Event Music' clear apart (names and help line) (CPM408)
+- Jukebox: the intro and closing tracks are still in the [Unused] album (CPM450)
+
+#### Other changes
+- Fixed: cpm430emu writes village records that the test harness overwrites before the game runs, so the reported square is never tested (CPM506)
+- Replacement ships (CPM510 follow-up): sinking-only trigger, no disbanding of the loaned Frigate, harbour lock for a recalled Frigate (CPM529)
+- Army Report part 2: armies by territory, per unit with orders, click to focus (CPM269)
+- Game side of the no-snapshot-on-a-broken-test rule: the release gate runs the known failing tests; promote refuses tests red on master (CPM545)
+- Memory suite: CPM11 popup save-under check failed once, passed on retry (gate of CPM296) (CPM535)
+- Fixed: Fix cpm93, new red in all three rel151 gates (jukebox cards CPM402 and CPM405 suspected) (CPM553)
+- Fixed: Fix t41 (reader: build found by the SHA256, the save's year, no crash): red on master since the 16 December suite (CPM552)
+- Fixed: Red on master: cpm562emu fails 2 release gates in a row; rel152 fixes it before its next gate (rule 79) (CPM575)
+
+#### Testing
+- Default scaler advinterp3x in every DOSBox configuration (CPM509)
+- Tests: bgdrive click and drag send timed single events with exact aim (CPM487)
+- Fixed: Every build, regen and in-game test fails on the desktop: the original game's install folder was renamed to per-language folders (EN, DE, ES, FR) and the game repo names the old folder in 137 places (CPM556)
+- Fixed: In-game drag suites f97, cpm299 and cpm301 fail on the desktop: the route module's data is gone when the test reads it during a held drag (also on the rel150 EXE) (CPM558)
+- Package version line shows the public name snapshot-0.NN (tools/make_release.py) (CPM530)
+- Gate runs the tests that failed last time and the master_red tests first, and stops at the first one that still fails (CPM562)
+- Fixed: Player patcher and crash watch: find a GOG install split into per-language folders (EN, DE, ES, FR) (CPM557)
+- Fixed: Fix cpm13emu and cpm408emu memory-size reds that fail the rel152 gate (CPM576)
+- Spike: what differs in the French, German and Spanish editions of Colonization from GOG and Steam (files, text resources, EXE, save format) and what the patcher must handle (CPM554)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
