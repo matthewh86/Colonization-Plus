@@ -1527,3 +1527,16 @@ Changes since snapshot-0.153 (work released in snapshot-0.154, snapshot-0.155, s
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.158 (2026-12-21)
+
+Changes since snapshot-0.157 (work released in snapshot-0.158, 2 items):
+
+#### Combat
+- Fixed: Fix f62 and q5 tests red on master (blocks rel148 release, rule 79) (CPM546)
+
+#### Testing
+- Fixed: integrate.py copy_work refills empty work-data folders in the integ worktree (CPM588)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
