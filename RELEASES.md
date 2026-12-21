@@ -8,7 +8,24 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-143 releases from rel1 to snapshot-0.153, 56 of them published.
+145 releases from rel1 to snapshot-0.155, 57 of them published.
+
+## snapshot-0.155 (2026-12-20)
+
+Published: [snapshot-0.155 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.155).
+
+2 items:
+
+- Jukebox: a close button in the top right corner (CPM406)
+- Remove the Master Craftsman profession and convert old saves (CPM386)
+
+## snapshot-0.154 (2026-12-20)
+
+Not published (internal test build).
+
+1 item:
+
+- Spike: what makes the fastest interaction-heavy tests fast, and which slow tests can use it (CPM559)
 
 ## snapshot-0.153 (2026-12-20)
 

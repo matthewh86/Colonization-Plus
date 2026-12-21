@@ -1488,3 +1488,19 @@ Changes since snapshot-0.146 (work released in snapshot-0.147, snapshot-0.148, s
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.155 (2026-12-20)
+
+Changes since snapshot-0.153 (work released in snapshot-0.154 and snapshot-0.155, 3 items):
+
+#### Colonies & production
+- Remove the Master Craftsman profession and convert old saves (CPM386)
+
+#### Audio
+- Jukebox: a close button in the top right corner (CPM406)
+
+#### Testing
+- Spike: what makes the fastest interaction-heavy tests fast, and which slow tests can use it (CPM559)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
