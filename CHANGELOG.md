@@ -1540,3 +1540,13 @@ Changes since snapshot-0.157 (work released in snapshot-0.158, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.159 (2026-12-21)
+
+Changes since snapshot-0.158 (work released in snapshot-0.159, 1 item):
+
+#### Testing
+- Gate runs the tests that failed last time and the master_red tests first, and stops at the first one that still fails (CPM562)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
