@@ -1504,3 +1504,26 @@ Changes since snapshot-0.153 (work released in snapshot-0.154 and snapshot-0.155
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.157 (2026-12-21)
+
+Changes since snapshot-0.153 (work released in snapshot-0.154, snapshot-0.155, snapshot-0.156 and snapshot-0.157, 8 items):
+
+#### Colonies & production
+- Remove the Master Craftsman profession and convert old saves (CPM386)
+
+#### Audio
+- Jukebox: a close button in the top right corner (CPM406)
+- Fixed: Jukebox: Washington Artillery March (2) is a duplicate of the first (CPM410)
+
+#### Other changes
+- Fixed: Red on the rel155 snapshot: cpm410 fails; the next release (rel156) fixes it (rule 79) (CPM592)
+
+#### Testing
+- Spike: what makes the fastest interaction-heavy tests fast, and which slow tests can use it (CPM559)
+- Fragments: an unknown TRIAGE section fails the card's precheck, never the release integrate (CPM574)
+- Fixed: Release promote step skipped when only art/text changed (rel156 master step refused COLPMENU.PIK) (CPM591)
+- Fixed: Every build, regen and in-game test fails on the desktop: the original game's install folder was renamed to per-language folders (EN, DE, ES, FR) and the game repo names the old folder in 137 places (CPM556)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
