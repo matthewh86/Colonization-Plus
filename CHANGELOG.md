@@ -1550,3 +1550,13 @@ Changes since snapshot-0.158 (work released in snapshot-0.159, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.160 (2026-12-22)
+
+Changes since snapshot-0.159 (work released in snapshot-0.160, 1 item):
+
+#### Other changes
+- A stream that breaks a test fixes it before any snapshot is produced (CPM544)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
