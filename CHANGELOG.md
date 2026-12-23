@@ -1616,3 +1616,33 @@ Changes since snapshot-0.164 (work released in snapshot-0.165, 5 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.166 (2026-12-23)
+
+Changes since snapshot-0.164 (work released in snapshot-0.165 and snapshot-0.166, 11 items):
+
+#### Stability & saves
+- Save and Load screens redesigned: Auto and Manual saves clearly apart (CPM398)
+
+#### Interface & information
+- Fixed: Make buttons and frame smaller on main menu (CPM148)
+
+#### Map generation
+- Grounding roll, advisor warning and shallow ship defence (CPM571)
+
+#### Audio
+- Mini jukebox: frame a few pixels taller so the song name and Full Jukebox button sit inside it (CPM412)
+
+#### Other changes
+- Colonization+ Mod rel165 (CPM611)
+- rel166 colplus release (CPM148): release gate failed, fix stream (CPM619)
+- Fixed: Red on the rel165 snapshot: b37emu fails; the next release (rel166) fixes it (rule 79) (CPM615)
+- Fixed: Red on the rel165 snapshot: cpm63 fails; the next release (rel166) fixes it (rule 79) (CPM616)
+- Fixed: Red on the rel165 snapshot: t21bemu fails; the next release (rel166) fixes it (rule 79) (CPM617)
+- Fixed: Red on the rel165 snapshot: t21emu fails; the next release (rel166) fixes it (rule 79) (CPM618)
+
+#### Testing
+- Translated mod text for French, German and Spanish (CPM586)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

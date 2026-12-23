@@ -8,7 +8,20 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-154 releases from rel1 to snapshot-0.165, 63 of them published.
+155 releases from rel1 to snapshot-0.166, 64 of them published.
+
+## snapshot-0.166 (2026-12-23)
+
+Published: [snapshot-0.166 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.166).
+
+6 items:
+
+- Fixed: Make buttons and frame smaller on main menu (CPM148)
+- rel166 colplus release (CPM148): release gate failed, fix stream (CPM619)
+- Fixed: Red on the rel165 snapshot: b37emu fails; the next release (rel166) fixes it (rule 79) (CPM615)
+- Fixed: Red on the rel165 snapshot: cpm63 fails; the next release (rel166) fixes it (rule 79) (CPM616)
+- Fixed: Red on the rel165 snapshot: t21bemu fails; the next release (rel166) fixes it (rule 79) (CPM617)
+- Fixed: Red on the rel165 snapshot: t21emu fails; the next release (rel166) fixes it (rule 79) (CPM618)
 
 ## snapshot-0.165 (2026-12-23)
 
