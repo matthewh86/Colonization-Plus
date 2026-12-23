@@ -1,0 +1,44 @@
+# VirusTotal report link for each released patcher (CPM352). Source kept in the hub (hub/ghpublic/); copied here as
+# .github/workflows/virustotal.yml with its script .github/scripts/virustotal_report.py (standard library only).
+# The key is the repository secret VT_API_KEY: never printed or written to a file. Free API: non-commercial use,
+# 4 requests a minute, 500 a day (the script keeps 16 s between requests; a rerun carries on after a daily limit).
+name: VirusTotal report
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "One release tag (relNN); empty: every published release without a report link (backfill)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run: nothing uploaded, no notes edited"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: virustotal-report
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - name: Check out the script
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - name: Scan the patcher and link the report
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          SCAN_TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.tag }}
+          SCAN_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+        run: python3 .github/scripts/virustotal_report.py
