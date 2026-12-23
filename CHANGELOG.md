@@ -1594,3 +1594,25 @@ Changes since snapshot-0.163 (work released in snapshot-0.164, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.165 (2026-12-23)
+
+Changes since snapshot-0.164 (work released in snapshot-0.165, 5 items):
+
+#### Stability & saves
+- Save and Load screens redesigned: Auto and Manual saves clearly apart (CPM398)
+
+#### Map generation
+- Grounding roll, advisor warning and shallow ship defence (CPM571)
+
+#### Audio
+- Mini jukebox: frame a few pixels taller so the song name and Full Jukebox button sit inside it (CPM412)
+
+#### Other changes
+- Colonization+ Mod rel165 (CPM611)
+
+#### Testing
+- Translated mod text for French, German and Spanish (CPM586)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

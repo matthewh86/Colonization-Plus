@@ -8,7 +8,19 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-153 releases from rel1 to snapshot-0.164, 63 of them published.
+154 releases from rel1 to snapshot-0.165, 64 of them published.
+
+## snapshot-0.165 (2026-12-23)
+
+Published: [snapshot-0.165 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.165).
+
+5 items:
+
+- Save and Load screens redesigned: Auto and Manual saves clearly apart (CPM398)
+- Translated mod text for French, German and Spanish (CPM586)
+- Grounding roll, advisor warning and shallow ship defence (CPM571)
+- Mini jukebox: frame a few pixels taller so the song name and Full Jukebox button sit inside it (CPM412)
+- Colonization+ Mod rel165 (CPM611)
 
 ## snapshot-0.164 (2026-12-22)
 
