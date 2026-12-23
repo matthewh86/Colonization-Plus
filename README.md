@@ -23,6 +23,8 @@ that were not published.
 
 The colony screen, the 1492 audience for an English player, and the choice of the next Founding Father.
 
+The [Showcase](https://matthewh86.github.io/Colonization-Plus/) and the [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html) pages are on the project's site.
+
 [Full Showcase](https://claude.ai/artifact/62NWUPvCgqhVpGCwXdvDPR)
 
 ## Download and install
