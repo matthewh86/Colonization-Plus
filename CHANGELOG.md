@@ -1683,3 +1683,18 @@ Changes since snapshot-0.167 (work released in snapshot-0.168 and snapshot-0.169
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.171 (2026-12-24)
+
+Changes since snapshot-0.169 (work released in snapshot-0.170 and snapshot-0.171, 4 items):
+
+#### Combat
+- Fixed: CPM602 part 2: fix, emulated test and records (CPM608) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm608)
+
+#### Testing
+- Card gates: auto-rebase on stale base and retry layout preflight once (CPM564)
+- First publish of Showcase and Completed Work to GitHub Pages (CPM461)
+- Gate map: save-format changes run the chunk-order tests (t21emu, t21bemu, b37emu, cpm63) (CPM620)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

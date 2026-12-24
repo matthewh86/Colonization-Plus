@@ -8,7 +8,25 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-158 releases from rel1 to snapshot-0.169, 66 of them published.
+160 releases from rel1 to snapshot-0.171, 67 of them published.
+
+## snapshot-0.171 (2026-12-24)
+
+Published: [snapshot-0.171 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.171).
+
+2 items:
+
+- Fixed: CPM602 part 2: fix, emulated test and records (CPM608) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm608)
+- Gate map: save-format changes run the chunk-order tests (t21emu, t21bemu, b37emu, cpm63) (CPM620)
+
+## snapshot-0.170 (2026-12-24)
+
+Not published (internal test build).
+
+2 items:
+
+- Card gates: auto-rebase on stale base and retry layout preflight once (CPM564)
+- First publish of Showcase and Completed Work to GitHub Pages (CPM461)
 
 ## snapshot-0.169 (2026-12-24)
 
