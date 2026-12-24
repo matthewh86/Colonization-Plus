@@ -8,7 +8,25 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-160 releases from rel1 to snapshot-0.171, 67 of them published.
+162 releases from rel1 to snapshot-0.173, 68 of them published.
+
+## snapshot-0.173 (2026-12-24)
+
+Published: [snapshot-0.173 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.173).
+
+3 items:
+
+- Fixed: crash_cause.py reads a B87 why 3 / 4 record (VM manager error, demo flag) as an invalid opcode (CPM610)
+- Fixed: Card gate refuses a changelog fragment naming a TRIAGE section that does not exist (CPM540)
+- Game setup toggle for the triangular trade variant (CPM333) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm333)
+
+## snapshot-0.172 (2026-12-24)
+
+Not published (internal test build).
+
+1 item:
+
+- Fixed: Crash on the OpenCol 'America' map (55 x 125): no guard against custom maps the game can't hold (CPM606)
 
 ## snapshot-0.171 (2026-12-24)
 

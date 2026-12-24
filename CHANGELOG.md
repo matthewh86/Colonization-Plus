@@ -1698,3 +1698,20 @@ Changes since snapshot-0.169 (work released in snapshot-0.170 and snapshot-0.171
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.173 (2026-12-24)
+
+Changes since snapshot-0.171 (work released in snapshot-0.172 and snapshot-0.173, 4 items):
+
+#### Stability & saves
+- Fixed: Crash on the OpenCol 'America' map (55 x 125): no guard against custom maps the game can't hold (CPM606)
+- Fixed: crash_cause.py reads a B87 why 3 / 4 record (VM manager error, demo flag) as an invalid opcode (CPM610)
+
+#### Colonies & production
+- Game setup toggle for the triangular trade variant (CPM333) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm333)
+
+#### Testing
+- Fixed: Card gate refuses a changelog fragment naming a TRIAGE section that does not exist (CPM540)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
