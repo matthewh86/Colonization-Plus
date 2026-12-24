@@ -1668,3 +1668,18 @@ Changes since snapshot-0.166 (work released in snapshot-0.167, 5 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.169 (2026-12-24)
+
+Changes since snapshot-0.167 (work released in snapshot-0.168 and snapshot-0.169, 4 items):
+
+#### Other changes
+- Test driver helper: wait_ram(g, pred, what) in tests/runner.py, the fast suites' wait on game memory, for every suite (CPM622)
+- Speed up cpm199 (about 1,480 s): a built save instead of three new games and 58 cheat-menu unit creations, waits on game memory instead of steady (CPM623)
+- Speed up the 13 slow emulated suites (cpm284emu 511 s, cpm443emu, cpm522emu, f10bemu, cpm388emu, r6emu and others over a minute) (CPM629) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm629)
+
+#### Testing
+- Speed up t18emu and cpm251emu: the release patcher build's candidate scoring in tools/make_release.py (found by CPM629) (CPM633) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm633)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

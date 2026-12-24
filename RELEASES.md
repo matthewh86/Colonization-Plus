@@ -8,7 +8,25 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-156 releases from rel1 to snapshot-0.167, 65 of them published.
+158 releases from rel1 to snapshot-0.169, 66 of them published.
+
+## snapshot-0.169 (2026-12-24)
+
+Published: [snapshot-0.169 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.169).
+
+2 items:
+
+- Speed up the 13 slow emulated suites (cpm284emu 511 s, cpm443emu, cpm522emu, f10bemu, cpm388emu, r6emu and others over a minute) (CPM629) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm629)
+- Speed up t18emu and cpm251emu: the release patcher build's candidate scoring in tools/make_release.py (found by CPM629) (CPM633) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm633)
+
+## snapshot-0.168 (2026-12-24)
+
+Not published (internal test build).
+
+2 items:
+
+- Test driver helper: wait_ram(g, pred, what) in tests/runner.py, the fast suites' wait on game memory, for every suite (CPM622)
+- Speed up cpm199 (about 1,480 s): a built save instead of three new games and 58 cheat-menu unit creations, waits on game memory instead of steady (CPM623)
 
 ## snapshot-0.167 (2026-12-24)
 
