@@ -1646,3 +1646,25 @@ Changes since snapshot-0.164 (work released in snapshot-0.165 and snapshot-0.166
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.167 (2026-12-24)
+
+Changes since snapshot-0.166 (work released in snapshot-0.167, 5 items):
+
+#### Stability & saves
+- Fixed: Invalid opcode crash at DEA3:0000 again on rel160 (testers' COLDUMP3 and COLDUMP4) (CPM601)
+
+#### Combat
+- Fixed: CPM602 part 1: reproduce test and classification (CPM602)
+
+#### Interface & information
+- Fixed: Labor adviser: Prev and Next buttons in the same place on every page (CPM297) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm297)
+
+#### Audio
+- Jukebox: click the progress groove to jump to that point of the song (CPM411)
+
+#### Other changes
+- rel167: release (CPM601 crash fix; gate failed on cpm601replay, release fix in place) (CPM631)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

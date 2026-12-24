@@ -8,7 +8,19 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-155 releases from rel1 to snapshot-0.166, 64 of them published.
+156 releases from rel1 to snapshot-0.167, 65 of them published.
+
+## snapshot-0.167 (2026-12-24)
+
+Published: [snapshot-0.167 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.167).
+
+5 items:
+
+- Fixed: Invalid opcode crash at DEA3:0000 again on rel160 (testers' COLDUMP3 and COLDUMP4) (CPM601)
+- Fixed: CPM602 part 1: reproduce test and classification (CPM602)
+- Jukebox: click the progress groove to jump to that point of the song (CPM411)
+- Fixed: Labor adviser: Prev and Next buttons in the same place on every page (CPM297) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm297)
+- rel167: release (CPM601 crash fix; gate failed on cpm601replay, release fix in place) (CPM631)
 
 ## snapshot-0.166 (2026-12-23)
 
