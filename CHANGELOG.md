@@ -1790,3 +1790,24 @@ Changes since snapshot-0.177 (work released in snapshot-0.179, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.180 (2026-12-25)
+
+Changes since snapshot-0.179 (work released in snapshot-0.180, 6 items):
+
+#### Stability & saves
+- Fixed: Tester COLDUMP1 (rel171): game stopped in the other nations' turn of spring 1499 (CPM645) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm645)
+
+#### Ships & movement
+- West African ports and the short Europe to Africa sea passage (CPM335)
+
+#### Colonies & production
+- Huntsman profession; Farmers lose the bonus on game (CPM180)
+
+#### Other changes
+- Speed up the suites with eight or more game starts by folding their cases into one session: f45, f19b, cpm91, f72, f23, cpm309, f19, f53c (CPM624) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm624)
+- Fixed: Red regression: cpm114emu fails on master 0e2b01079b (CPM663)
+- Fixed: Red regression: cpm601emu fails on master 0e2b01079b (CPM664)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

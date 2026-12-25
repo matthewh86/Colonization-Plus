@@ -8,7 +8,20 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-167 releases from rel1 to snapshot-0.179, 72 of them published.
+168 releases from rel1 to snapshot-0.180, 73 of them published.
+
+## snapshot-0.180 (2026-12-25)
+
+Published: [snapshot-0.180 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.180).
+
+6 items:
+
+- Speed up the suites with eight or more game starts by folding their cases into one session: f45, f19b, cpm91, f72, f23, cpm309, f19, f53c (CPM624) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm624)
+- Fixed: Red regression: cpm114emu fails on master 0e2b01079b (CPM663)
+- Fixed: Red regression: cpm601emu fails on master 0e2b01079b (CPM664)
+- Fixed: Tester COLDUMP1 (rel171): game stopped in the other nations' turn of spring 1499 (CPM645) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm645)
+- West African ports and the short Europe to Africa sea passage (CPM335)
+- Huntsman profession; Farmers lose the bonus on game (CPM180)
 
 ## snapshot-0.179 (2026-12-25)
 
