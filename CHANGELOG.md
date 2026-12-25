@@ -1715,3 +1715,25 @@ Changes since snapshot-0.171 (work released in snapshot-0.172 and snapshot-0.173
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.174 (2026-12-24)
+
+Changes since snapshot-0.171 (work released in snapshot-0.172, snapshot-0.173 and snapshot-0.174, 7 items):
+
+#### Stability & saves
+- Fixed: Crash on the OpenCol 'America' map (55 x 125): no guard against custom maps the game can't hold (CPM606)
+- Fixed: crash_cause.py reads a B87 why 3 / 4 record (VM manager error, demo flag) as an invalid opcode (CPM610)
+
+#### Colonies & production
+- Game setup toggle for the triangular trade variant (CPM333) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm333)
+
+#### Interface & information
+- Patcher also supplies the DOSBox .bat launchers and configs (0.74, Staging, X) (CPM637)
+- Redesign the foreign affairs report: fewer pages, more per page (CPM158)
+
+#### Testing
+- Fixed: Card gate refuses a changelog fragment naming a TRIAGE section that does not exist (CPM540)
+- Fixed: Released patcher flagged by 11/70 antivirus engines incl. Microsoft Defender (rel171) (CPM638) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm638)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
