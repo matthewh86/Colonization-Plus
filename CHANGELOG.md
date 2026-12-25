@@ -1764,3 +1764,16 @@ Changes since snapshot-0.175 (work released in snapshot-0.176, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.177 (2026-12-25)
+
+Changes since snapshot-0.176 (work released in snapshot-0.177, 2 items):
+
+#### Ships & movement
+- An Explore order for Scouts (CPM168) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm168)
+
+#### Other changes
+- rel177: release (its gate failed; fixed in place by flow rule releasefix) (CPM668)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

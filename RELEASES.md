@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-165 releases from rel1 to snapshot-0.176, 70 of them published.
+166 releases from rel1 to snapshot-0.177, 71 of them published.
+
+## snapshot-0.177 (2026-12-25)
+
+Published: [snapshot-0.177 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.177).
+
+2 items:
+
+- An Explore order for Scouts (CPM168) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm168)
+- rel177: release (its gate failed; fixed in place by flow rule releasefix) (CPM668)
 
 ## snapshot-0.176 (2026-12-25)
 
