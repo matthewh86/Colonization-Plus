@@ -1737,3 +1737,17 @@ Changes since snapshot-0.171 (work released in snapshot-0.172, snapshot-0.173 an
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.175 (2026-12-25)
+
+Changes since snapshot-0.174 (work released in snapshot-0.175, 3 items):
+
+#### Colonies & production
+- Fixed: Colony screen: NEXT and PREV buttons flash their text when clicked (CPM420)
+- Apply the approved building costs to the game (CPM387) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm387)
+
+#### Interface & information
+- Fixed: Main menu: Start Game frame clashes with the logo and its buttons cover the Start a Game title (CPM426) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm426)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

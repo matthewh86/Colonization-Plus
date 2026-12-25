@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-163 releases from rel1 to snapshot-0.174, 68 of them published.
+164 releases from rel1 to snapshot-0.175, 69 of them published.
+
+## snapshot-0.175 (2026-12-25)
+
+Published: [snapshot-0.175 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.175).
+
+3 items:
+
+- Fixed: Colony screen: NEXT and PREV buttons flash their text when clicked (CPM420)
+- Fixed: Main menu: Start Game frame clashes with the logo and its buttons cover the Start a Game title (CPM426) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm426)
+- Apply the approved building costs to the game (CPM387) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm387)
 
 ## snapshot-0.174 (2026-12-24)
 
