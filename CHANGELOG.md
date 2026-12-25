@@ -1751,3 +1751,16 @@ Changes since snapshot-0.174 (work released in snapshot-0.175, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.176 (2026-12-25)
+
+Changes since snapshot-0.175 (work released in snapshot-0.176, 2 items):
+
+#### Other changes
+- Speed up the suites with five to seven game starts by folding sessions: f10f, b5follow, f11, m3, cpm306, t21b, f84, f101, f76, cpm187, f44, f106, t44, f88 (CPM625)
+
+#### Testing
+- Regeneration: the unit-variant code layout in seconds, not 8 minutes (CPM655)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
