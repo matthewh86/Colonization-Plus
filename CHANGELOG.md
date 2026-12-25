@@ -1777,3 +1777,16 @@ Changes since snapshot-0.176 (work released in snapshot-0.177, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.179 (2026-12-25)
+
+Changes since snapshot-0.177 (work released in snapshot-0.179, 2 items):
+
+#### Other changes
+- rel179: release (its gate failed; fixed in place by flow rule releasefix) (CPM678)
+
+#### Testing
+- Upper memory 1 of 3: measure, set the size limit, cut f89 and n8s4 (CPM348) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm348)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
