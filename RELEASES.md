@@ -8,11 +8,11 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-168 releases from rel1 to snapshot-0.180, 73 of them published.
+168 releases from rel1 to snapshot-0.180, 72 of them published.
 
 ## snapshot-0.180 (2026-12-25)
 
-Published: [snapshot-0.180 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.180).
+Withdrawn: removed from GitHub, a test failed on it.
 
 6 items:
 
