@@ -1811,3 +1811,40 @@ Changes since snapshot-0.179 (work released in snapshot-0.180, 6 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.182 (2026-12-26)
+
+Changes since snapshot-0.179 (work released in snapshot-0.180, snapshot-0.181 and snapshot-0.182, 18 items):
+
+#### Stability & saves
+- Fixed: Tester COLDUMP1 (rel171): game stopped in the other nations' turn of spring 1499 (CPM645) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm645)
+- Fixed: integrate.py marks the ledger records of every contained branch, and stops on a base that fails its own space check (CPM673) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm673)
+
+#### Ships & movement
+- West African ports and the short Europe to Africa sea passage (CPM335)
+
+#### Colonies & production
+- Huntsman profession; Farmers lose the bonus on game (CPM180)
+- Town Hall line: only Continental Assembly and Capitol widen the work area (CPM312)
+
+#### Interface & information
+- Fixed: Game Options: hide the Triangular Trade entry behind a feature flag until the variant is built (CPM650) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm650)
+- Selecting another nation's tile shows a breakdown of the units there (CPM311)
+
+#### Other changes
+- Speed up the suites with eight or more game starts by folding their cases into one session: f45, f19b, cpm91, f72, f23, cpm309, f19, f53c (CPM624) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm624)
+- Fixed: Red regression: cpm114emu fails on master 0e2b01079b (CPM663)
+- Fixed: Red regression: cpm601emu fails on master 0e2b01079b (CPM664)
+- Replace fixed sleeps and steady waits with waits on game memory in the slowest-waiting suites: f8a, memory, b74, cpm197, cpm278, cpm139, f75, f76, b82, cpm187 (CPM628) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm628)
+- rel181: release (its gate failed; fixed in place by flow rule releasefix) (CPM916)
+- integrate.py keeps both sides of docs/CHANGES.md entries, as it does for MODLOG, TRIAGE and SCENARIOS (CPM646) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm646)
+- Fixed: Red on master in rel180's full suite: cpm586, cpm645emu, msgkeys (Explore texts in DE/FR/ES, two test faults) (CPM917)
+- Fixed: cpm311 is red on snapshot-0.180: the map panel over an empty square differs from the original's (CPM921)
+- rel182: release (its gate failed; fixed in place by flow rule releasefix) (CPM946)
+
+#### Testing
+- Fixed: The patcher does not work on Linux (CPM649)
+- Upper memory 2 of 3: cut postrep, postc, jukebox and postal to the size limit (CPM440) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm440)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

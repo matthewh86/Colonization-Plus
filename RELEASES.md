@@ -8,7 +8,33 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-168 releases from rel1 to snapshot-0.180, 72 of them published.
+170 releases from rel1 to snapshot-0.182, 73 of them published.
+
+## snapshot-0.182 (2026-12-26)
+
+Published: [snapshot-0.182 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.182).
+
+8 items:
+
+- integrate.py keeps both sides of docs/CHANGES.md entries, as it does for MODLOG, TRIAGE and SCENARIOS (CPM646) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm646)
+- Fixed: integrate.py marks the ledger records of every contained branch, and stops on a base that fails its own space check (CPM673) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm673)
+- Fixed: The patcher does not work on Linux (CPM649)
+- Upper memory 2 of 3: cut postrep, postc, jukebox and postal to the size limit (CPM440) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm440)
+- Fixed: Red on master in rel180's full suite: cpm586, cpm645emu, msgkeys (Explore texts in DE/FR/ES, two test faults) (CPM917)
+- Fixed: cpm311 is red on snapshot-0.180: the map panel over an empty square differs from the original's (CPM921)
+- Selecting another nation's tile shows a breakdown of the units there (CPM311)
+- rel182: release (its gate failed; fixed in place by flow rule releasefix) (CPM946)
+
+## snapshot-0.181 (2026-12-26)
+
+Not published (internal test build).
+
+4 items:
+
+- Replace fixed sleeps and steady waits with waits on game memory in the slowest-waiting suites: f8a, memory, b74, cpm197, cpm278, cpm139, f75, f76, b82, cpm187 (CPM628) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm628)
+- Fixed: Game Options: hide the Triangular Trade entry behind a feature flag until the variant is built (CPM650) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm650)
+- Town Hall line: only Continental Assembly and Capitol widen the work area (CPM312)
+- rel181: release (its gate failed; fixed in place by flow rule releasefix) (CPM916)
 
 ## snapshot-0.180 (2026-12-25)
 
