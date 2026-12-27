@@ -8,7 +8,47 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-170 releases from rel1 to snapshot-0.182, 71 of them published.
+174 releases from rel1 to snapshot-0.186, 72 of them published.
+
+## snapshot-0.186 (2026-12-27)
+
+Published: [snapshot-0.186 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.186).
+
+1 item:
+
+- Glacial ice sheet apart from habitable coastal Arctic (CPM437)
+
+## snapshot-0.185 (2026-12-27)
+
+Not published (internal test build).
+
+2 items:
+
+- Waiting game workers start a PowerShell every 2 s each: list DOSBox windows with a direct Windows call (CPM926)
+- The gate checks for new fixed waits in its preflight, in seconds, not after an hour of games (CPM984)
+
+## snapshot-0.184 (2026-12-27)
+
+Not published (internal test build).
+
+6 items:
+
+- Two more test helper files select the small harness set on a branch gate, not every in-game suite (CPM924)
+- Fixed: A game suite that makes no progress is stopped alone and run again, so one hung test cannot hold a gate for ever (CPM934)
+- Fixed: A game window that stops answering cannot freeze its suite: bgdrive's window calls never wait on DOSBox (CPM937)
+- Fixed: cpm306 in-game test fails on low-land Small random maps: its upper bound of 0.9 x candidate cells is exceeded on master about once in seven Small maps (CPM923)
+- Fixed: integrate.py also keeps both sides of docs/DONE_WORK.md entries (two of three back-outs of rel181 named it) (CPM915) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm915)
+- Fixed: Edit Terrain cheat changes the transposed square (x and y swapped) (CPM508)
+
+## snapshot-0.183 (2026-12-26)
+
+Not published (internal test build).
+
+3 items:
+
+- Fixed: Site page built from the artifact template (game repository) (CPM654) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm654)
+- Every test step waits on a state change, never a fixed time: ratchet on time.sleep and steady waits, then convert all suites (CPM659)
+- Read state from game memory instead of saving the game: e1, f10c, f56, f10b, f10, cpm314, q8, f6b2 and the save reads left after the folding cards (CPM626)
 
 ## snapshot-0.182 (2026-12-26)
 

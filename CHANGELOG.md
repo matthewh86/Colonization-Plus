@@ -1848,3 +1848,30 @@ Changes since snapshot-0.179 (work released in snapshot-0.180, snapshot-0.181 an
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.186 (2026-12-27)
+
+Changes since snapshot-0.182 (work released in snapshot-0.183, snapshot-0.184, snapshot-0.185 and snapshot-0.186, 12 items):
+
+#### Interface & information
+- Fixed: Edit Terrain cheat changes the transposed square (x and y swapped) (CPM508)
+
+#### Map generation
+- Glacial ice sheet apart from habitable coastal Arctic (CPM437)
+
+#### Other changes
+- Read state from game memory instead of saving the game: e1, f10c, f56, f10b, f10, cpm314, q8, f6b2 and the save reads left after the folding cards (CPM626)
+- Two more test helper files select the small harness set on a branch gate, not every in-game suite (CPM924)
+- Fixed: A game suite that makes no progress is stopped alone and run again, so one hung test cannot hold a gate for ever (CPM934)
+- Fixed: A game window that stops answering cannot freeze its suite: bgdrive's window calls never wait on DOSBox (CPM937)
+- Waiting game workers start a PowerShell every 2 s each: list DOSBox windows with a direct Windows call (CPM926)
+- The gate checks for new fixed waits in its preflight, in seconds, not after an hour of games (CPM984)
+
+#### Testing
+- Fixed: Site page built from the artifact template (game repository) (CPM654) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm654)
+- Every test step waits on a state change, never a fixed time: ratchet on time.sleep and steady waits, then convert all suites (CPM659)
+- Fixed: cpm306 in-game test fails on low-land Small random maps: its upper bound of 0.9 x candidate cells is exceeded on master about once in seven Small maps (CPM923)
+- Fixed: integrate.py also keeps both sides of docs/DONE_WORK.md entries (two of three back-outs of rel181 named it) (CPM915) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm915)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
