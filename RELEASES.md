@@ -8,7 +8,23 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-176 releases from rel1 to snapshot-0.188, 74 of them published.
+178 releases from rel1 to snapshot-0.190, 75 of them published.
+
+## snapshot-0.190 (2026-12-27)
+
+Published: [snapshot-0.190 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.190).
+
+1 item:
+
+- Game Options: Colonist disloyalty, Mail network and separate Wars of Independence as switchable options (CPM614) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm614)
+
+## snapshot-0.189 (2026-12-27)
+
+Not published (internal test build).
+
+1 item:
+
+- Write the missing change-log entries of eleven merged cards (CPM999)
 
 ## snapshot-0.188 (2026-12-27)
 

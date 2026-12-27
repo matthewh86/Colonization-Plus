@@ -1901,3 +1901,16 @@ Changes since snapshot-0.187 (work released in snapshot-0.188, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.190 (2026-12-27)
+
+Changes since snapshot-0.188 (work released in snapshot-0.189 and snapshot-0.190, 2 items):
+
+#### Stability & saves
+- Write the missing change-log entries of eleven merged cards (CPM999)
+
+#### Colonies & production
+- Game Options: Colonist disloyalty, Mail network and separate Wars of Independence as switchable options (CPM614) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm614)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
