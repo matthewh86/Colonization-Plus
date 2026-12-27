@@ -8,7 +8,17 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-174 releases from rel1 to snapshot-0.186, 72 of them published.
+175 releases from rel1 to snapshot-0.187, 73 of them published.
+
+## snapshot-0.187 (2026-12-27)
+
+Published: [snapshot-0.187 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.187).
+
+3 items:
+
+- Speed up the whole test suite: bring the slow older tests to the pace of the newer ones (CPM516)
+- Native Tribes: the eight signed leader portraits in the game (four moods, greeting screens and the Colonizopedia page) (CPM347)
+- The change log names CPM414 and CPM312, two game changes released without a player entry (CPM981)
 
 ## snapshot-0.186 (2026-12-27)
 

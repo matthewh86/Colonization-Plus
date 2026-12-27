@@ -1875,3 +1875,19 @@ Changes since snapshot-0.182 (work released in snapshot-0.183, snapshot-0.184, s
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.187 (2026-12-27)
+
+Changes since snapshot-0.186 (work released in snapshot-0.187, 3 items):
+
+#### Natives & missions
+- Native Tribes: the eight signed leader portraits in the game (four moods, greeting screens and the Colonizopedia page) (CPM347)
+
+#### Other changes
+- The change log names CPM414 and CPM312, two game changes released without a player entry (CPM981)
+
+#### Testing
+- Speed up the whole test suite: bring the slow older tests to the pace of the newer ones (CPM516)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
