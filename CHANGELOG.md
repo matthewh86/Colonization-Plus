@@ -1891,3 +1891,13 @@ Changes since snapshot-0.186 (work released in snapshot-0.187, 3 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.188 (2026-12-27)
+
+Changes since snapshot-0.187 (work released in snapshot-0.188, 1 item):
+
+#### Other changes
+- Suites f6b34, r10 and ffc no longer go red by the game's random numbers (CPM985) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm985)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
