@@ -1914,3 +1914,26 @@ Changes since snapshot-0.188 (work released in snapshot-0.189 and snapshot-0.190
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.192 (2026-12-28)
+
+Changes since snapshot-0.188 (work released in snapshot-0.189, snapshot-0.190, snapshot-0.191 and snapshot-0.192, 6 items):
+
+#### Stability & saves
+- Write the missing change-log entries of eleven merged cards (CPM999)
+
+#### Colonies & production
+- Game Options: Colonist disloyalty, Mail network and separate Wars of Independence as switchable options (CPM614) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm614)
+
+#### Interface & information
+- Message Options row for the Colony Adviser's loyalty box (CPM164): Pop-up / Summary / Off, Pop-up by default (CPM235) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm235)
+
+#### Other changes
+- Fixed: Red regression: cpm454guard fails on master efc0a444c0 (CPM1006)
+
+#### Testing
+- Two test flakes: cpm312 when no raid burns the hall, and the lost arrow key in the f78 tab helper (CPM931)
+- A card's gate starts no further in-game suite once a gameless suite is red for good (CPM1002) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1002)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

@@ -8,7 +8,25 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-178 releases from rel1 to snapshot-0.190, 74 of them published.
+180 releases from rel1 to snapshot-0.192, 75 of them published.
+
+## snapshot-0.192 (2026-12-28)
+
+Published: [snapshot-0.192 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.192).
+
+2 items:
+
+- A card's gate starts no further in-game suite once a gameless suite is red for good (CPM1002) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1002)
+- Message Options row for the Colony Adviser's loyalty box (CPM164): Pop-up / Summary / Off, Pop-up by default (CPM235) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm235)
+
+## snapshot-0.191 (2026-12-28)
+
+Not published (internal test build).
+
+2 items:
+
+- Two test flakes: cpm312 when no raid burns the hall, and the lost arrow key in the f78 tab helper (CPM931)
+- Fixed: Red regression: cpm454guard fails on master efc0a444c0 (CPM1006)
 
 ## snapshot-0.190 (2026-12-27)
 
