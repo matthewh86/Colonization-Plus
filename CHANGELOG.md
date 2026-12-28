@@ -1937,3 +1937,14 @@ Changes since snapshot-0.188 (work released in snapshot-0.189, snapshot-0.190, s
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.193 (2026-12-28)
+
+Changes since snapshot-0.192 (work released in snapshot-0.193, 2 items):
+
+#### Other changes
+- Fixed: Measure replay slowdown beside a gate (CPM976) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm976)
+- make_release.py leaves nothing half-made in a finished package and does not build one again (CPM994) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm994)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
