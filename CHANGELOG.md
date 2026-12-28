@@ -1948,3 +1948,13 @@ Changes since snapshot-0.192 (work released in snapshot-0.193, 2 items):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.194 (2026-12-28)
+
+Changes since snapshot-0.193 (work released in snapshot-0.194, 1 item):
+
+#### Interface & information
+- In-game screenshots of the German, French and Spanish editions beside English (the user asked) (CPM1032) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1032)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

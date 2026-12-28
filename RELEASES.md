@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-181 releases from rel1 to snapshot-0.193, 76 of them published.
+182 releases from rel1 to snapshot-0.194, 77 of them published.
+
+## snapshot-0.194 (2026-12-28)
+
+Published: [snapshot-0.194 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.194).
+
+1 item:
+
+- In-game screenshots of the German, French and Spanish editions beside English (the user asked) (CPM1032) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1032)
 
 ## snapshot-0.193 (2026-12-28)
 
