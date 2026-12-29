@@ -8,7 +8,24 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-188 releases from rel1 to snapshot-0.200, 80 of them published.
+190 releases from rel1 to snapshot-0.202, 81 of them published.
+
+## snapshot-0.202 (2026-12-29)
+
+Published: [snapshot-0.202 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.202).
+
+2 items:
+
+- Fixed: Later patchers still flagged by Microsoft Defender (rel192 Wacatac.C!ml) after rel171 was cleared: ship the clean scan-trial form (CPM1030) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1030)
+- Review advice for CPM628: 5 point(s) (CPM671) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm671)
+
+## snapshot-0.201 (2026-12-29)
+
+Not published (internal test build).
+
+1 item:
+
+- Fixed: Red regression: t18start fails on master e58f284cfa (CPM1077)
 
 ## snapshot-0.200 (2026-12-29)
 

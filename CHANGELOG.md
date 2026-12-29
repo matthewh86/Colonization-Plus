@@ -2012,3 +2012,17 @@ Changes since snapshot-0.199 (work released in snapshot-0.200, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.202 (2026-12-29)
+
+Changes since snapshot-0.200 (work released in snapshot-0.201 and snapshot-0.202, 3 items):
+
+#### Stability & saves
+- Fixed: Later patchers still flagged by Microsoft Defender (rel192 Wacatac.C!ml) after rel171 was cleared: ship the clean scan-trial form (CPM1030) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1030)
+
+#### Other changes
+- Fixed: Red regression: t18start fails on master e58f284cfa (CPM1077)
+- Review advice for CPM628: 5 point(s) (CPM671) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm671)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
