@@ -1958,3 +1958,24 @@ Changes since snapshot-0.193 (work released in snapshot-0.194, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.196 (2026-12-29)
+
+Changes since snapshot-0.193 (work released in snapshot-0.194, snapshot-0.195 and snapshot-0.196, 6 items):
+
+#### Ships & movement
+- Fixed: CPM571 follow-up A: grounding damages the ship (CPM643) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm643)
+- Fixed: CPM571 follow-up B: viewer colony counts as adjacent (CPM928) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm928)
+- Fixed: CPM571 follow-up C: damaged-ship case, text suite and record (CPM929) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm929)
+
+#### Interface & information
+- In-game screenshots of the German, French and Spanish editions beside English (the user asked) (CPM1032) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1032)
+
+#### Other changes
+- Fixed: Replay progress watch replaces the wall limit (CPM978) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm978)
+
+#### Testing
+- Baseline recorder and store for the original game's results, keyed by scenario, script and game build hashes (CPM1025) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1025)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

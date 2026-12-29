@@ -8,7 +8,26 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-182 releases from rel1 to snapshot-0.194, 76 of them published.
+184 releases from rel1 to snapshot-0.196, 77 of them published.
+
+## snapshot-0.196 (2026-12-29)
+
+Published: [snapshot-0.196 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.196).
+
+3 items:
+
+- Fixed: CPM571 follow-up A: grounding damages the ship (CPM643) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm643)
+- Fixed: CPM571 follow-up B: viewer colony counts as adjacent (CPM928) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm928)
+- Fixed: CPM571 follow-up C: damaged-ship case, text suite and record (CPM929) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm929)
+
+## snapshot-0.195 (2026-12-28)
+
+Not published (internal test build).
+
+2 items:
+
+- Fixed: Replay progress watch replaces the wall limit (CPM978) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm978)
+- Baseline recorder and store for the original game's results, keyed by scenario, script and game build hashes (CPM1025) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1025)
 
 ## snapshot-0.194 (2026-12-28)
 
