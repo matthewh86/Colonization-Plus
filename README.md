@@ -8,12 +8,12 @@ that were not published.
 
 ## Showcase
 
-- **Eight European powers and twelve native tribes.** Portugal, Russia, Denmark and Sweden join the original four, each with its own bonus, unique unit, monarch and throne room; the Inuit, Haida, Mapuche and Guarani join the tribes.
-- **65 Founding Fathers in a Continental Congress.** 40 new fathers, all drawn full length, are elected into seven Congress offices that unlock foreign trade, factories, Continentals and the Declaration.
-- **Six new production chains.** Dye, Naval Stores, Chocolate, Jewellery, Trade Goods and Coinage, with their crops, experts and three building levels each, shown in a colony screen split into two quarters.
-- **A War of Independence for every power.** Rivals stay in the game, computer powers face their own Royal Expeditionary Force, and an Audience with the King can win independence peacefully.
-- **Bigger worlds.** Small, Normal and Large maps up to 70 x 90, a Large Americas drawn from real geography, fog of war, and four seasons a year from 1700.
-- **Better tools for long games.** Trade routes with 8 stops, rebuilt advisers, unlimited saves, a jukebox for your own MIDI music, and hot-seat play for up to eight people on one PC.
+- **Home Port Seasons.** Each power sees its own home port on the Europe screen, from London to Gothenburg, changing with the season over an animated sea; from 1700 the year has four turns.
+- **8 powers.** Portugal, Russia, Denmark and Sweden join England, France, Spain and the Netherlands, each with its own bonus, flag, colony names, monarch and throne room.
+- **Unique Units.** Each power fields one unit nobody else can, from the English East Indiaman to Russia's Cossacks, and computer powers use theirs too.
+- **Multiple Wars of Independence.** Rivals stay in the game after you declare: every power declares in its own time, faces its own Royal Expeditionary Force, and wins or is crushed.
+- **Disloyal Colonists.** Captured colonists stay loyal to the nation they came from: they keep their origin, may defect back, and colonies holding them show their risk of revolt.
+- **Expanded Continental Congress and Seats.** 65 Founding Fathers, 40 of them new, are elected into seven Congress offices that unlock foreign trade, factories, Continentals and the Declaration.
 
 | Original | Colonization+ |
 | --- | --- |
