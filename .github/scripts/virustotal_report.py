@@ -5,7 +5,7 @@ Runs on the public Colonization-Plus repository (its .github/workflows/virustota
 hub/ghpublic/), with the Python standard library only: no outside code receives the key.
 
 For each published release (one tag, or every published release whose notes lack a correct link: the backfill) it
-downloads only the assets named like the patcher (ColonizationMod-relNN-Patcher.exe; never run), hashes them, asks
+downloads only the assets named like the patcher (ColonizationMod-relNN-Patcher.exe or .zip, CPM1030; never run), hashes them, asks
 VirusTotal (API v3) for the file, uploads it when VirusTotal does not know it (the large-file upload address over
 32 MB), waits for the analysis (a time ceiling), writes the counts and the flagging engines to the run summary, raises
 one warning annotation per release with detections, and puts a "### VirusTotal" block with one "VirusTotal report"
@@ -32,7 +32,7 @@ import urllib.request
 import uuid
 from pathlib import Path
 
-ASSET_RX = re.compile(r"^ColonizationMod-rel\d+-Patcher\.exe$")
+ASSET_RX = re.compile(r"^ColonizationMod-rel\d+-Patcher\.(exe|zip)$")   # CPM1030: the zip asset too
 VT_API = "https://www.virustotal.com/api/v3"
 VT_GUI = "https://www.virustotal.com/gui/file/"
 GH_API = "https://api.github.com"
