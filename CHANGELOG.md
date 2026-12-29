@@ -2002,3 +2002,13 @@ Changes since snapshot-0.198 (work released in snapshot-0.199, 1 item):
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.200 (2026-12-29)
+
+Changes since snapshot-0.199 (work released in snapshot-0.200, 1 item):
+
+#### Map generation
+- Huntsman: saves, prepared maps and documents (CPM983) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm983)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

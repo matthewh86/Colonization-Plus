@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-187 releases from rel1 to snapshot-0.199, 79 of them published.
+188 releases from rel1 to snapshot-0.200, 80 of them published.
+
+## snapshot-0.200 (2026-12-29)
+
+Published: [snapshot-0.200 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.200).
+
+1 item:
+
+- Huntsman: saves, prepared maps and documents (CPM983) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm983)
 
 ## snapshot-0.199 (2026-12-29)
 
