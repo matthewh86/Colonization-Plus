@@ -2026,3 +2026,13 @@ Changes since snapshot-0.200 (work released in snapshot-0.201 and snapshot-0.202
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.203 (2026-12-29)
+
+Changes since snapshot-0.202 (work released in snapshot-0.203, 1 item):
+
+#### REF & independence
+- Public main page: the headline pills become Home Port Seasons, 8 powers, Unique Units, Multiple Wars of Independence, Disloyal Colonists, Expanded Continental Congress and Seats (CPM1093)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
