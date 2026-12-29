@@ -8,7 +8,23 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-184 releases from rel1 to snapshot-0.196, 77 of them published.
+186 releases from rel1 to snapshot-0.198, 78 of them published.
+
+## snapshot-0.198 (2026-12-29)
+
+Published: [snapshot-0.198 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.198).
+
+1 item:
+
+- Linux ColDump watcher and report writer (CPM1012) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1012)
+
+## snapshot-0.197 (2026-12-29)
+
+Not published (internal test build).
+
+1 item:
+
+- Fixed: Integrate tool: records of contained branches are marked merged before the holder's (CPM1047)
 
 ## snapshot-0.196 (2026-12-29)
 

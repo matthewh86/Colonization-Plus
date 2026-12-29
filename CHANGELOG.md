@@ -1979,3 +1979,16 @@ Changes since snapshot-0.193 (work released in snapshot-0.194, snapshot-0.195 an
 
 #### Installing
 Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.198 (2026-12-29)
+
+Changes since snapshot-0.196 (work released in snapshot-0.197 and snapshot-0.198, 2 items):
+
+#### Stability & saves
+- Linux ColDump watcher and report writer (CPM1012) [Completed Work](https://claude.ai/artifact/BfKynsMfDVMSf9iejPkpBa#cpm1012)
+
+#### Other changes
+- Fixed: Integrate tool: records of contained branches are marked merged before the holder's (CPM1047)
+
+#### Installing
+Download the Patcher .exe below, run it and pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
