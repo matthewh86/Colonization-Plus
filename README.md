@@ -15,13 +15,18 @@ that were not published.
 - **Disloyal Colonists.** Captured colonists stay loyal to the nation they came from: they keep their origin, may defect back, and colonies holding them show their risk of revolt.
 - **Expanded Continental Congress and Seats.** 65 Founding Fathers, 40 of them new, are elected into seven Congress offices that unlock foreign trade, factories, Continentals and the Declaration.
 
-| Original | Colonization+ |
-| --- | --- |
-| ![Original colony screen](docs/img/colony_original.png) | ![Colonization+ colony screen, docks quarter](docs/img/colony_mod.png) |
-| ![Original 1492 audience with the King](docs/img/audience_original.png) | ![Colonization+ 1492 audience with Henry VII in England's throne room](docs/img/audience_mod.png) |
-| ![Original Founding Father choice](docs/img/fathers_original.png) | ![Colonization+ Continental Congress selection with portraits](docs/img/fathers_mod.png) |
+| Feature | Original | Colonization+ |
+| --- | --- | --- |
+| Home Port Seasons | ![Original Europe harbour](docs/images/home-ports-and-four-seasons-1.png) | ![London harbour in winter](docs/images/home-ports-and-four-seasons-3.png) |
+| 8 powers | | ![Choosing a power from eight flags](docs/images/eight-european-powers-1.png) |
+| Unique Units | | ![A village offers France its braves as Native Allies](docs/images/a-unique-unit-for-every-power-1.png) |
+| Multiple Wars of Independence | ![Original: the King's warning repeats every turn](docs/images/every-power-fights-for-independence-1.png) | ![Colonization+: the King gives up a war the REF cannot finish](docs/images/every-power-fights-for-independence-2.png) |
+| Disloyal Colonists | ![Original: a captured colonist looks like any other](docs/img/disloyal_original.png) | ![Colonization+: a band in his former nation's colour marks a captured colonist](docs/img/disloyal_mod.png) |
+| Expanded Continental Congress and Seats | ![Original: the question whether to declare independence](docs/images/a-congress-with-offices-2.png) | ![Colonization+: the Congress chamber with its seven offices](docs/images/a-congress-with-offices-1.png) |
 
-The colony screen, the 1492 audience for an English player, and the choice of the next Founding Father.
+The Europe screen through the seasons, the choice of eight powers, France recruiting Native Allies, a War of
+Independence the King gives up, a captured colonist marked with the colour of the nation he came from, and the
+Congress chamber where fathers take its seven seats.
 
 The [Showcase](https://matthewh86.github.io/Colonization-Plus/) and the [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html) pages are on the project's site.
 
