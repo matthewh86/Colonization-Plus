@@ -53,3 +53,5 @@ Sid Meier's Colonization is a trademark of its owners; this is an unofficial fan
 Colonization+ is licensed under [CC BY-NC-SA 4.0](LICENSE): you may share and adapt it for non-commercial
 purposes, with credit, under the same licence. The licence covers only the mod's own material, not the original
 game, which belongs to its owners.
+
+[Roadmap: what is planned next](https://matthewh86.github.io/Colonization-Plus/roadmap.html)
