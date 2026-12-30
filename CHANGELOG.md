@@ -2061,3 +2061,13 @@ Changes since snapshot-0.200 (work released in snapshot-0.201, snapshot-0.202, s
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.207 (2026-12-30)
+
+Changes since snapshot-0.206 (work released in snapshot-0.207, 1 item):
+
+#### Testing
+- Per-language title check job and docs (CPM969) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm969)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
