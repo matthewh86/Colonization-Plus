@@ -8,7 +8,32 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-191 releases from rel1 to snapshot-0.203, 80 of them published.
+194 releases from rel1 to snapshot-0.206, 81 of them published.
+
+## snapshot-0.206 (2026-12-30)
+
+Published: [snapshot-0.206 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.206).
+
+1 item:
+
+- Fixed: Founding Fathers: an election's last step can be skipped, leaving the count at 1 and the next father set, so no choice is offered (CPM1114) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1114)
+
+## snapshot-0.205 (2026-12-30)
+
+Not published (internal test build).
+
+2 items:
+
+- Fixed: Red on the rel202 snapshot: n8start fails; the next release (rel203) fixes it (rule 79) (CPM1123)
+- Fixed: Tester: cannot choose the 2nd or 3rd Founding Father after the first (patched install; the user's preview test works) (CPM1088) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1088)
+
+## snapshot-0.204 (2026-12-29)
+
+Not published (internal test build).
+
+1 item:
+
+- Translate DEBUG and COLONY, test cases and document (CPM965) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm965)
 
 ## snapshot-0.203 (2026-12-29)
 

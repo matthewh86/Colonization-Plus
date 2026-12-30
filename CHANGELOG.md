@@ -2036,3 +2036,28 @@ Changes since snapshot-0.202 (work released in snapshot-0.203, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.206 (2026-12-30)
+
+Changes since snapshot-0.200 (work released in snapshot-0.201, snapshot-0.202, snapshot-0.203, snapshot-0.204, snapshot-0.205 and snapshot-0.206, 8 items):
+
+#### Stability & saves
+- Fixed: Later patchers still flagged by Microsoft Defender (rel192 Wacatac.C!ml) after rel171 was cleared: ship the clean scan-trial form (CPM1030) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1030)
+
+#### REF & independence
+- Public main page: the headline pills become Home Port Seasons, 8 powers, Unique Units, Multiple Wars of Independence, Disloyal Colonists, Expanded Continental Congress and Seats (CPM1093)
+
+#### Interface & information
+- Translate DEBUG and COLONY, test cases and document (CPM965) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm965)
+
+#### Founding Fathers
+- Fixed: Tester: cannot choose the 2nd or 3rd Founding Father after the first (patched install; the user's preview test works) (CPM1088) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1088)
+- Fixed: Founding Fathers: an election's last step can be skipped, leaving the count at 1 and the next father set, so no choice is offered (CPM1114) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1114)
+
+#### Other changes
+- Fixed: Red regression: t18start fails on master e58f284cfa (CPM1077)
+- Review advice for CPM628: 5 point(s) (CPM671) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm671)
+- Fixed: Red on the rel202 snapshot: n8start fails; the next release (rel203) fixes it (rule 79) (CPM1123)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
