@@ -8,7 +8,24 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-199 releases from rel1 to snapshot-0.211, 83 of them published.
+201 releases from rel1 to snapshot-0.213, 84 of them published.
+
+## snapshot-0.213 (2026-12-31)
+
+Published: [snapshot-0.213 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.213).
+
+1 item:
+
+- Jesuits for Catholic nations only, Preachers for Protestant nations (CPM319) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm319)
+
+## snapshot-0.212 (2026-12-31)
+
+Not published (internal test build).
+
+2 items:
+
+- Fixed: Nightly red: cpm626saves' kept table does not follow f10b's split into two cases (CPM1154)
+- Fixed: The test runner counts a passing line that holds the word Error as a failure (CPM1082) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1082)
 
 ## snapshot-0.211 (2026-12-31)
 

@@ -2097,3 +2097,20 @@ Changes since snapshot-0.210 (work released in snapshot-0.211, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.213 (2026-12-31)
+
+Changes since snapshot-0.210 (work released in snapshot-0.211, snapshot-0.212 and snapshot-0.213, 4 items):
+
+#### Nations & big features
+- Jesuits for Catholic nations only, Preachers for Protestant nations (CPM319) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm319)
+
+#### Audio
+- Fixed: Jukebox: Natural variation makes no audible difference (CPM404) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm404)
+
+#### Other changes
+- Fixed: Nightly red: cpm626saves' kept table does not follow f10b's split into two cases (CPM1154)
+- Fixed: The test runner counts a passing line that holds the word Error as a failure (CPM1082) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1082)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
