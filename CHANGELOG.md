@@ -2150,3 +2150,19 @@ Changes since snapshot-0.216 (work released in snapshot-0.217, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.219 (2026-12-31)
+
+Changes since snapshot-0.217 (work released in snapshot-0.218 and snapshot-0.219, 3 items):
+
+#### Colonies & production
+- Food split: Grain and Fish as separate goods, both feed colonists (Grain first, then Fish) (CPM494) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm494)
+
+#### Map generation
+- Customized games: native village count option (Few, Moderate, Many) (CPM307) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm307)
+
+#### Other changes
+- Fixed: cpm307b small, normal, large fail on every gate since rel216: its base build now has the village popup (CPM1173)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
