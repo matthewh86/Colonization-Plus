@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-201 releases from rel1 to snapshot-0.213, 84 of them published.
+202 releases from rel1 to snapshot-0.214, 85 of them published.
+
+## snapshot-0.214 (2026-12-31)
+
+Published: [snapshot-0.214 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.214).
+
+1 item:
+
+- Computer route cost for restricted water and documents (CPM572) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm572)
 
 ## snapshot-0.213 (2026-12-31)
 

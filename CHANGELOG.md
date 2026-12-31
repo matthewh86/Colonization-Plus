@@ -2114,3 +2114,13 @@ Changes since snapshot-0.210 (work released in snapshot-0.211, snapshot-0.212 an
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.214 (2026-12-31)
+
+Changes since snapshot-0.213 (work released in snapshot-0.214, 1 item):
+
+#### Map generation
+- Computer route cost for restricted water and documents (CPM572) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm572)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
