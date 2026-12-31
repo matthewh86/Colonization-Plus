@@ -2071,3 +2071,19 @@ Changes since snapshot-0.206 (work released in snapshot-0.207, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.210 (2026-12-31)
+
+Changes since snapshot-0.207 (work released in snapshot-0.208, snapshot-0.209 and snapshot-0.210, 3 items):
+
+#### Ships & movement
+- Go To route preview appears at once (CPM389) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm389)
+
+#### Other changes
+- Game test run_parallel_retry_test reads the shared master ref twice in one check: a release beside the nightly suite could turn it red (HUB1496) (CPM986) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm986)
+
+#### Testing
+- Speed up the three slowest suites: cpm386 (about 13 min), f10b (about 8 min), f52soak (about 4.5 min), keeping every check (CPM1028) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1028)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

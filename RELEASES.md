@@ -8,7 +8,31 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-195 releases from rel1 to snapshot-0.207, 82 of them published.
+198 releases from rel1 to snapshot-0.210, 83 of them published.
+
+## snapshot-0.210 (2026-12-31)
+
+Published: [snapshot-0.210 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.210).
+
+1 item:
+
+- Go To route preview appears at once (CPM389) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm389)
+
+## snapshot-0.209 (2026-12-30)
+
+Not published (internal test build).
+
+1 item:
+
+- Speed up the three slowest suites: cpm386 (about 13 min), f10b (about 8 min), f52soak (about 4.5 min), keeping every check (CPM1028) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1028)
+
+## snapshot-0.208 (2026-12-30)
+
+Not published (internal test build).
+
+1 item:
+
+- Game test run_parallel_retry_test reads the shared master ref twice in one check: a release beside the nightly suite could turn it red (HUB1496) (CPM986) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm986)
 
 ## snapshot-0.207 (2026-12-30)
 
