@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-204 releases from rel1 to snapshot-0.216, 86 of them published.
+205 releases from rel1 to snapshot-0.217, 87 of them published.
+
+## snapshot-0.217 (2026-12-31)
+
+Published: [snapshot-0.217 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.217).
+
+1 item:
+
+- Fixed: Army Report: the bottom border table runs off the screen (CPM391) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm391)
 
 ## snapshot-0.216 (2026-12-31)
 

@@ -2140,3 +2140,13 @@ Changes since snapshot-0.214 (work released in snapshot-0.215 and snapshot-0.216
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.217 (2026-12-31)
+
+Changes since snapshot-0.216 (work released in snapshot-0.217, 1 item):
+
+#### Interface & information
+- Fixed: Army Report: the bottom border table runs off the screen (CPM391) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm391)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
