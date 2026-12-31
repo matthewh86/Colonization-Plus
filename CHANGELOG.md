@@ -2124,3 +2124,19 @@ Changes since snapshot-0.213 (work released in snapshot-0.214, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.216 (2026-12-31)
+
+Changes since snapshot-0.214 (work released in snapshot-0.215 and snapshot-0.216, 3 items):
+
+#### Map generation
+- Customized games: native village count option (Few, Moderate, Many) (CPM307) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm307)
+
+#### Other changes
+- Fixed: Red regression: f84 fails on master 6412c1803e (CPM1160)
+
+#### Testing
+- Translated mod text for French, German and Spanish (CPM586) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm586)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
