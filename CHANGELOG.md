@@ -2208,3 +2208,16 @@ Changes since snapshot-0.221 (work released in snapshot-0.222, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.224 (2027-01-01)
+
+Changes since snapshot-0.222 (work released in snapshot-0.223 and snapshot-0.224, 2 items):
+
+#### Stability & saves
+- Fixed: the nine callers of the map redraw routed through one patched stub (CPM943) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm943)
+
+#### Other changes
+- Fixed: check_space: a branch just reset onto the release branch lends it its reserved space (CPM1194)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
