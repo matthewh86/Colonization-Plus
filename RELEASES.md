@@ -8,7 +8,15 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-208 releases from rel1 to snapshot-0.220, 88 of them published.
+209 releases from rel1 to snapshot-0.221, 89 of them published.
+
+## snapshot-0.221 (2027-01-01)
+
+Published: [snapshot-0.221 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.221).
+
+1 item:
+
+- Fixed: check_space: a branch just reset onto the release branch lends it its reserved space (CPM1194)
 
 ## snapshot-0.220 (2027-01-01)
 
