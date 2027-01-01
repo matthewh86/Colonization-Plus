@@ -2198,3 +2198,13 @@ Changes since snapshot-0.220 (work released in snapshot-0.221, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.222 (2027-01-01)
+
+Changes since snapshot-0.221 (work released in snapshot-0.222, 1 item):
+
+#### Stability & saves
+- Fixed: closing a Colonizopedia page or an adviser report no longer crashes (invalid opcode) (CPM1168) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1168)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
