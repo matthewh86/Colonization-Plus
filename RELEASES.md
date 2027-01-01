@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-207 releases from rel1 to snapshot-0.219, 87 of them published.
+208 releases from rel1 to snapshot-0.220, 88 of them published.
+
+## snapshot-0.220 (2027-01-01)
+
+Published: [snapshot-0.220 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.220).
+
+2 items:
+
+- Every nation gets both a unique land unit and a unique sea unit (CPM322) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm322)
+- Fixed: langpack_docs and cpm516 fail on master since snapshot-0.219: a stale language table and a test that names no parts (CPM1184)
 
 ## snapshot-0.219 (2026-12-31)
 

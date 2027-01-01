@@ -2166,3 +2166,25 @@ Changes since snapshot-0.217 (work released in snapshot-0.218 and snapshot-0.219
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.220 (2027-01-01)
+
+Changes since snapshot-0.217 (work released in snapshot-0.218, snapshot-0.219 and snapshot-0.220, 5 items):
+
+#### Colonies & production
+- Food split, stage 1: Fish defined as a hidden extra good (CPM494) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm494)
+
+#### Map generation
+- Customized games: Few, Moderate or Many native villages (CPM307) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm307)
+
+#### Nations & big features
+- Every nation gets both a unique land unit and a unique sea unit (CPM322) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm322)
+
+#### Other changes
+- Fixed: cpm307b small, normal, large fail on every gate since rel216: its base build now has the village popup (CPM1173)
+
+#### Testing
+- Fixed: langpack_docs and cpm516 fail on master since snapshot-0.219: a stale language table and a test that names no parts (CPM1184)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
