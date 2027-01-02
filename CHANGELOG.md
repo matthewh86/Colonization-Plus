@@ -2242,3 +2242,13 @@ Changes since snapshot-0.224 (work released in snapshot-0.225 and snapshot-0.226
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.227 (2027-01-02)
+
+Changes since snapshot-0.226 (work released in snapshot-0.227, 1 item):
+
+#### Stability & saves
+- Fixed: The Linux patcher passes the publisher's privacy check (uncompressed, trimmed, checked at build time) (CPM1196) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1196)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
