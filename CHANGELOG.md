@@ -2252,3 +2252,16 @@ Changes since snapshot-0.226 (work released in snapshot-0.227, 1 item):
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.228 (2027-01-02)
+
+Changes since snapshot-0.227 (work released in snapshot-0.228, 2 items):
+
+#### Natives & missions
+- Visited native villages show a marker on the map (CPM156) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm156)
+
+#### Colonies & production
+- Fixed: A Head Teacher in a college or university no longer crashes the game: the trade list is paged (CPM1021) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1021)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

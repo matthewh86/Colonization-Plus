@@ -8,7 +8,16 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-215 releases from rel1 to snapshot-0.227, 93 of them published.
+216 releases from rel1 to snapshot-0.228, 94 of them published.
+
+## snapshot-0.228 (2027-01-02)
+
+Published: [snapshot-0.228 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.228).
+
+2 items:
+
+- Fixed: A Head Teacher in a college or university no longer crashes the game: the trade list is paged (CPM1021) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1021)
+- Visited native villages show a marker on the map (CPM156) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm156)
 
 ## snapshot-0.227 (2027-01-02)
 
