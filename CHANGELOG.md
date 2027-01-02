@@ -2221,3 +2221,24 @@ Changes since snapshot-0.222 (work released in snapshot-0.223 and snapshot-0.224
 
 #### Installing
 Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.
+
+## snapshot-0.226 (2027-01-02)
+
+Changes since snapshot-0.224 (work released in snapshot-0.225 and snapshot-0.226, 6 items):
+
+#### Europe, taxes & the Crown
+- Triangular Trade, Europe: covered goods table, halved sale price, stock per power kept and saved (CPM334) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm334)
+
+#### Interface & information
+- Fixed: Profession menu: a tab with no job to offer is not shown (CPM1162) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1162)
+
+#### Other changes
+- Fixed: patches/modchk records are written in one step (CPM954) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm954)
+- rel225: release (its gate failed; fixed in place by flow rule releasefix) (CPM1204)
+
+#### Testing
+- Fixed: Test harness: bgdrive takes the game's SDL window, not the input indicator's, on a job's own desktop (CPM1201)
+- Flaky test: f10b_soak calls a game behind a battle message stopped, costs a 17 min retry (CPM1206)
+
+#### Installing
+Download the Patcher below and run it (a .zip: unpack the whole zip first and run the .exe in the unpacked folder), then pick your Colonization folder. It checks the game files, backs up the originals in COLMOD_BACKUP and can restore them. It contains only the mod's changes, not the game.

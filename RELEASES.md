@@ -8,7 +8,27 @@ Every Colonization+ release, newest first: when it was made, whether a patcher w
 - Work done before rel1 (2026-10-22 to 2026-10-26) is listed at the end.
 - Each item is listed under the release its Completed Work entry names. A few items changed only the project's tests or documents outside a release and are not listed.
 
-212 releases from rel1 to snapshot-0.224, 91 of them published.
+214 releases from rel1 to snapshot-0.226, 92 of them published.
+
+## snapshot-0.226 (2027-01-02)
+
+Published: [snapshot-0.226 on GitHub](https://github.com/matthewh86/Colonization-Plus/releases/tag/snapshot-0.226).
+
+2 items:
+
+- Fixed: Profession menu: a tab with no job to offer is not shown (CPM1162) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm1162)
+- Triangular Trade, Europe: covered goods table, halved sale price, stock per power kept and saved (CPM334) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm334)
+
+## snapshot-0.225 (2027-01-02)
+
+Not published (internal test build).
+
+4 items:
+
+- Fixed: patches/modchk records are written in one step (CPM954) [Completed Work](https://matthewh86.github.io/Colonization-Plus/completed-work.html#cpm954)
+- Fixed: Test harness: bgdrive takes the game's SDL window, not the input indicator's, on a job's own desktop (CPM1201)
+- rel225: release (its gate failed; fixed in place by flow rule releasefix) (CPM1204)
+- Flaky test: f10b_soak calls a game behind a battle message stopped, costs a 17 min retry (CPM1206)
 
 ## snapshot-0.224 (2027-01-01)
 
